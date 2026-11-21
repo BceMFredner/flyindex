@@ -1,0 +1,44 @@
+{
+  "variant": "shuffled",
+  "seed": 23,
+  "seconds": 9.656668899580836,
+  "episodes": 30000,
+  "best_validation_reward": 0.44637539982795715,
+  "history": [
+    {
+      "steps": 5000,
+      "validation_reward": 0.3106152415275574,
+      "exploration_rate": 0.823564705882353
+    },
+    {
+      "steps": 10000,
+      "validation_reward": 0.444496214389801,
+      "exploration_rate": 0.6470941176470588
+    },
+    {
+      "steps": 15000,
+      "validation_reward": 0.44637539982795715,
+      "exploration_rate": 0.47062352941176466
+    },
+    {
+      "steps": 20000,
+      "validation_reward": 0.44600218534469604,
+      "exploration_rate": 0.2941529411764706
+    },
+    {
+      "steps": 25000,
+      "validation_reward": 0.4455963373184204,
+      "exploration_rate": 0.11768235294117646
+    },
+    {
+      "steps": 30000,
+      "validation_reward": 0.44352275133132935,
+      "exploration_rate": 0.1
+    }
+  ],
+  "config_fingerprint": "3b1d35383589edc8",
+  "training_fingerprint": "0301b56a67490924e4a803518942d692b62f7b31b4bfe276b09dfc59db8428fa",
+  "architecture": [],
+  "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+  "observation_features": 32
+}

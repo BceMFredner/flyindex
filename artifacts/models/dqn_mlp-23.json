@@ -1,0 +1,47 @@
+{
+  "variant": "dqn_mlp",
+  "seed": 23,
+  "seconds": 15.448057800531387,
+  "episodes": 30000,
+  "best_validation_reward": 0.4478527903556824,
+  "history": [
+    {
+      "steps": 5000,
+      "validation_reward": 0.44403645396232605,
+      "exploration_rate": 0.823564705882353
+    },
+    {
+      "steps": 10000,
+      "validation_reward": 0.44763702154159546,
+      "exploration_rate": 0.6470941176470588
+    },
+    {
+      "steps": 15000,
+      "validation_reward": 0.44690173864364624,
+      "exploration_rate": 0.47062352941176466
+    },
+    {
+      "steps": 20000,
+      "validation_reward": 0.44664883613586426,
+      "exploration_rate": 0.2941529411764706
+    },
+    {
+      "steps": 25000,
+      "validation_reward": 0.4478527903556824,
+      "exploration_rate": 0.11768235294117646
+    },
+    {
+      "steps": 30000,
+      "validation_reward": 0.44762805104255676,
+      "exploration_rate": 0.1
+    }
+  ],
+  "config_fingerprint": "3b1d35383589edc8",
+  "architecture": [
+    64,
+    64
+  ],
+  "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+  "observation_features": 13,
+  "training_fingerprint": "86f8903ad98e0dbc36cf445df64a5a638fa1f6dc23bdb1313075fe14bdd1a373"
+}

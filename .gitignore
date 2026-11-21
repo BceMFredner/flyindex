@@ -1,0 +1,38 @@
+# Local installation, credentials, downloaded sources and database cluster
+/.venv/
+/.runtime/
+/.cache/
+/.tmp/
+/data/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python build and tool output
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+/build/
+/dist/
+.coverage
+htmlcov/
+
+# Recomputable caches and local logs (final models and reports are published)
+/artifacts/cache/
+*.log
+*.tmp
+*.part
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# flyindex.zip and its checksum are intentionally included for downloading.

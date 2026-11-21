@@ -1,0 +1,43 @@
+{
+  "variant": "flywire",
+  "seed": 23,
+  "seconds": 14.914186700247228,
+  "episodes": 30000,
+  "best_validation_reward": 0.29487285017967224,
+  "history": [
+    {
+      "steps": 5000,
+      "validation_reward": 0.2265011966228485,
+      "exploration_rate": 0.823564705882353
+    },
+    {
+      "steps": 10000,
+      "validation_reward": 0.2575264573097229,
+      "exploration_rate": 0.6470941176470588
+    },
+    {
+      "steps": 15000,
+      "validation_reward": 0.25636860728263855,
+      "exploration_rate": 0.47062352941176466
+    },
+    {
+      "steps": 20000,
+      "validation_reward": 0.29487285017967224,
+      "exploration_rate": 0.2941529411764706
+    },
+    {
+      "steps": 25000,
+      "validation_reward": 0.27016481757164,
+      "exploration_rate": 0.11768235294117646
+    },
+    {
+      "steps": 30000,
+      "validation_reward": 0.25243106484413147,
+      "exploration_rate": 0.1
+    }
+  ],
+  "config_fingerprint": "3b1d35383589edc8",
+  "architecture": [],
+  "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+  "observation_features": 1024
+}

@@ -1,0 +1,134 @@
+{
+  "time": "2026-11-15T22:59:03.434344+05:00",
+  "config": {
+    "rows": 300000,
+    "max_indexes": 3,
+    "budget_mb": 32.0,
+    "train_contexts": 256,
+    "validation_contexts": 64,
+    "test_contexts": 64,
+    "ood_contexts": 64,
+    "seeds": [
+      11,
+      23,
+      47
+    ],
+    "steps": 30000,
+    "brain_ms": 80,
+    "dt_ms": 1.0,
+    "sensor_neurons": 2048,
+    "readout_neurons": 512,
+    "brain_seed": 730,
+    "physical_contexts": 6,
+    "physical_repeats": 5,
+    "storage_penalty": 0.02,
+    "write_penalty": 0.25,
+    "port": 55432
+  },
+  "config_fingerprint": "3b1d35383589edc8",
+  "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "cpu_count": 16,
+  "ram_bytes": 34278830080,
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "2.3.3",
+    "pyarrow": "23.0.1",
+    "psycopg": "3.3.9",
+    "torch": "2.9.1+cpu",
+    "stable-baselines3": "2.9.2",
+    "gymnasium": "1.4.0"
+  },
+  "sources": {
+    "repository": "philshiu/Drosophila_brain_model",
+    "commit": "91bdd1e7dcf193f3e7ca5a8933497fcef63b7960",
+    "files": [
+      {
+        "file": "Completeness_783.csv",
+        "sha256": "bbb847a4cc2caaa7a16349722d220c087317b946d148d4d592d94d250617a311",
+        "bytes": 3327347
+      },
+      {
+        "file": "Connectivity_783.parquet",
+        "sha256": "efeb23fb99098e9c390f6869969b2a121a2ee92c833cfc45ecb2c1d8e1af0347",
+        "bytes": 100804642
+      },
+      {
+        "file": "model.py",
+        "sha256": "fc45837d7122c6ce2a7f3f2f23c515992e4b232aadb919efabb72337fac88e4e",
+        "bytes": 11900
+      },
+      {
+        "file": "Readme.md",
+        "sha256": "0654ac53f9af85000b50f6a5d2297aade8602c507a44e811f8aff602629c2625",
+        "bytes": 3617
+      },
+      {
+        "file": "LICENSE",
+        "sha256": "3621f6d6476189190e2960fa43f11b275ba4eca848fdac50a1ba2925de6223e8",
+        "bytes": 1085
+      }
+    ]
+  },
+  "disk_free_bytes": {
+    "C:/": 5962309632,
+    "E:/": 74130128896
+  },
+  "database_runtime": {
+    "postgres": {
+      "url": "https://get.enterprisedb.com/postgresql/postgresql-17.11-3-windows-x64-binaries.zip",
+      "sha256": "4b8db0930c38f6ef845db919551dedda3b6b845aeb0927b3d79a6e8e9e4537cf"
+    },
+    "hypopg": {
+      "url": "https://github.com/user-attachments/files/29232287/pgSQL17.hypopg.1.4.3.binary.zip",
+      "sha256": "a80cd7ce759ebf790f4c8fa2a069b95821469c3285ca2e413984b90636d1ff91",
+      "files": [
+        {
+          "file": ".runtime\\pgsql\\share\\extension\\hypopg--1.3.1--1.4.0.sql",
+          "sha256": "ca25ba0351899ee930873532116f2aca9d181c3a824e98e455f189cf03e40c65"
+        },
+        {
+          "file": ".runtime\\pgsql\\share\\extension\\hypopg--1.3.1.sql",
+          "sha256": "8f6a78dfba444a319c1a51210fea6a159025998a949ac27e30481ad61349d777"
+        },
+        {
+          "file": ".runtime\\pgsql\\share\\extension\\hypopg--1.4.0--1.4.1.sql",
+          "sha256": "9edbc4ba8c43d98dc5e781d2893d33f294f189e1d2253fda2f08321bed3be1fd"
+        },
+        {
+          "file": ".runtime\\pgsql\\share\\extension\\hypopg--1.4.0.sql",
+          "sha256": "a37edb2fcab041d191340e2938bfb07a5c8d389091a6ed4b99e992b10bcca781"
+        },
+        {
+          "file": ".runtime\\pgsql\\share\\extension\\hypopg--1.4.1--1.4.2.sql",
+          "sha256": "9edbc4ba8c43d98dc5e781d2893d33f294f189e1d2253fda2f08321bed3be1fd"
+        },
+        {
+          "file": ".runtime\\pgsql\\share\\extension\\hypopg--1.4.1.sql",
+          "sha256": "a37edb2fcab041d191340e2938bfb07a5c8d389091a6ed4b99e992b10bcca781"
+        },
+        {
+          "file": ".runtime\\pgsql\\share\\extension\\hypopg--1.4.2--1.4.3.sql",
+          "sha256": "9edbc4ba8c43d98dc5e781d2893d33f294f189e1d2253fda2f08321bed3be1fd"
+        },
+        {
+          "file": ".runtime\\pgsql\\share\\extension\\hypopg--1.4.2.sql",
+          "sha256": "a37edb2fcab041d191340e2938bfb07a5c8d389091a6ed4b99e992b10bcca781"
+        },
+        {
+          "file": ".runtime\\pgsql\\share\\extension\\hypopg--1.4.3.sql",
+          "sha256": "a37edb2fcab041d191340e2938bfb07a5c8d389091a6ed4b99e992b10bcca781"
+        },
+        {
+          "file": ".runtime\\pgsql\\share\\extension\\hypopg.control",
+          "sha256": "284ee8b188ff51f4001997d2dd322438eb98cecfb6c8bf411a144c214ffb72b8"
+        },
+        {
+          "file": ".runtime\\pgsql\\lib\\hypopg.dll",
+          "sha256": "95b105bf9c06911120560f83df909b591e6eee4a5614af668da54f90fbb99f0f"
+        }
+      ]
+    }
+  }
+}

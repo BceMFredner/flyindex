@@ -1,0 +1,24 @@
+{
+  "specification": {
+    "rows": 300000,
+    "seed": 20261115,
+    "schema_version": 1
+  },
+  "customers": 30000,
+  "items": 900000,
+  "postgres": "PostgreSQL 17.11 on x86_64-windows, compiled by msvc-19.44.35228, 64-bit",
+  "table_sizes": [
+    [
+      "customers",
+      2056192
+    ],
+    [
+      "orders",
+      44621824
+    ],
+    [
+      "items",
+      60129280
+    ]
+  ]
+}

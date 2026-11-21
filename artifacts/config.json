@@ -1,0 +1,25 @@
+{
+  "rows": 300000,
+  "max_indexes": 3,
+  "budget_mb": 32.0,
+  "train_contexts": 256,
+  "validation_contexts": 64,
+  "test_contexts": 64,
+  "ood_contexts": 64,
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "steps": 30000,
+  "brain_ms": 80,
+  "dt_ms": 1.0,
+  "sensor_neurons": 2048,
+  "readout_neurons": 512,
+  "brain_seed": 730,
+  "physical_contexts": 6,
+  "physical_repeats": 5,
+  "storage_penalty": 0.02,
+  "write_penalty": 0.25,
+  "port": 55432
+}

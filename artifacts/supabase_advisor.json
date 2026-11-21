@@ -1,0 +1,146 @@
+[
+  {
+    "query": "customer_orders",
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (customer_id)"
+    ],
+    "matched_candidates": [
+      0
+    ],
+    "cost_before": 8366.04,
+    "cost_after": 46.7,
+    "seconds": 0.012160800397396088
+  },
+  {
+    "query": "recent_orders",
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (created_day)"
+    ],
+    "matched_candidates": [
+      1
+    ],
+    "cost_before": 8386.49,
+    "cost_after": 5017.28,
+    "seconds": 0.0015846006572246552
+  },
+  {
+    "query": "rare_status",
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (status)"
+    ],
+    "matched_candidates": [
+      2
+    ],
+    "cost_before": 8396.39,
+    "cost_after": 5032.47,
+    "seconds": 0.0014916006475687027
+  },
+  {
+    "query": "region_join",
+    "statements": [
+      "CREATE INDEX ON public.customers USING btree (region)"
+    ],
+    "matched_candidates": [
+      7
+    ],
+    "cost_before": 8999.82,
+    "cost_after": 8676.29,
+    "seconds": 0.0025332998484373093
+  },
+  {
+    "query": "product_items",
+    "statements": [
+      "CREATE INDEX ON public.items USING btree (product_id)"
+    ],
+    "matched_candidates": [
+      5
+    ],
+    "cost_before": 16115.23,
+    "cost_after": 325.97,
+    "seconds": 0.0024118004366755486
+  },
+  {
+    "query": "customer_recent",
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (customer_id)"
+    ],
+    "matched_candidates": [
+      0
+    ],
+    "cost_before": 9116.02,
+    "cost_after": 46.71,
+    "seconds": 0.0015233000740408897
+  },
+  {
+    "query": "order_items",
+    "statements": [
+      "CREATE INDEX ON public.items USING btree (order_id)"
+    ],
+    "matched_candidates": [
+      6
+    ],
+    "cost_before": 16115.02,
+    "cost_after": 19.81,
+    "seconds": 0.001414700411260128
+  },
+  {
+    "query": "status_recent",
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (created_day)",
+      "CREATE INDEX ON public.orders USING btree (status)"
+    ],
+    "matched_candidates": [
+      1,
+      2
+    ],
+    "cost_before": 9118.62,
+    "cost_after": 3223.12,
+    "seconds": 0.0016818000003695488
+  },
+  {
+    "query": "region_customers",
+    "statements": [
+      "CREATE INDEX ON public.customers USING btree (region)"
+    ],
+    "matched_candidates": [
+      7
+    ],
+    "cost_before": 541.89,
+    "cost_after": 218.36,
+    "seconds": 0.0014896998181939125
+  },
+  {
+    "query": "region_status_join",
+    "statements": [
+      "CREATE INDEX ON public.customers USING btree (region)",
+      "CREATE INDEX ON public.orders USING btree (status)"
+    ],
+    "matched_candidates": [
+      2,
+      7
+    ],
+    "cost_before": 8956.88,
+    "cost_after": 5269.43,
+    "seconds": 0.0016871998086571693
+  },
+  {
+    "query": "scan_aggregate",
+    "statements": [],
+    "matched_candidates": [],
+    "cost_before": 9116.05,
+    "cost_after": 9116.05,
+    "seconds": 0.0014135995879769325
+  },
+  {
+    "query": "date_range",
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (created_day)"
+    ],
+    "matched_candidates": [
+      1
+    ],
+    "cost_before": 9123.1,
+    "cost_after": 4331.23,
+    "seconds": 0.0014652004465460777
+  }
+]

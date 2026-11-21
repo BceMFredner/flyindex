@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "tests_passed": 19,
+  "dependency_check": "passed",
+  "compile_check": "passed",
+  "database_restart": "passed",
+  "row_counts": [
+    30000,
+    300000,
+    900000
+  ],
+  "active_indexes": [
+    "fi_customers_region",
+    "fi_items_product_id",
+    "fi_orders_customer_id_created_day"
+  ],
+  "active_index_bytes": 13336576,
+  "final_model_count": 12,
+  "evaluation_rows": 2560,
+  "physical_query_measurements": 1680,
+  "write_batch_measurements": 80,
+  "source_hashes": "verified",
+  "report_generation": "passed after fixing missing report-module import",
+  "project_gib": 2.3132693404331803,
+  "free_gib": {
+    "C:/": 5.5422515869140625,
+    "E:/": 69.02572631835938
+  }
+}
