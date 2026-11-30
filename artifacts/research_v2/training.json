@@ -1,0 +1,1577 @@
+[
+  {
+    "variant": "dqn_mlp",
+    "seed": 11,
+    "seconds": 31.01612989977002,
+    "episodes": 50000,
+    "best_validation_reward": 0.3562656044960022,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.35313671827316284,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.35454249382019043,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.35502520203590393,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.3562656044960022,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.3552093505859375,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.35607653856277466,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "5cd0a51cecdfbef08c73d99967857fe88a22a94db7d6af4a4a755fd234c1a192",
+    "architecture": [
+      64,
+      64
+    ],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 13,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "dqn_mlp",
+    "seed": 23,
+    "seconds": 30.063152099959552,
+    "episodes": 50000,
+    "best_validation_reward": 0.35648420453071594,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.35168564319610596,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.35412317514419556,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.35460108518600464,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.35553181171417236,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.35648420453071594,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.3552374839782715,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "5cd0a51cecdfbef08c73d99967857fe88a22a94db7d6af4a4a755fd234c1a192",
+    "architecture": [
+      64,
+      64
+    ],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 13,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "dqn_mlp",
+    "seed": 47,
+    "seconds": 29.831812200136483,
+    "episodes": 50000,
+    "best_validation_reward": 0.3553841710090637,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.34904927015304565,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.35401859879493713,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.3525676429271698,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.3553841710090637,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.3549771308898926,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.35446852445602417,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "5cd0a51cecdfbef08c73d99967857fe88a22a94db7d6af4a4a755fd234c1a192",
+    "architecture": [
+      64,
+      64
+    ],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 13,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "dqn_mlp",
+    "seed": 71,
+    "seconds": 29.253077699802816,
+    "episodes": 50000,
+    "best_validation_reward": 0.3558826446533203,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.35009169578552246,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.35412710905075073,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.35485851764678955,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.3558826446533203,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.3550623655319214,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.35522323846817017,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "5cd0a51cecdfbef08c73d99967857fe88a22a94db7d6af4a4a755fd234c1a192",
+    "architecture": [
+      64,
+      64
+    ],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 13,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "dqn_mlp",
+    "seed": 101,
+    "seconds": 29.27489920053631,
+    "episodes": 50000,
+    "best_validation_reward": 0.35652631521224976,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.35034483671188354,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.35492652654647827,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.35567063093185425,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.3562764823436737,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.35572439432144165,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.35652631521224976,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "5cd0a51cecdfbef08c73d99967857fe88a22a94db7d6af4a4a755fd234c1a192",
+    "architecture": [
+      64,
+      64
+    ],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 13,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "flywire",
+    "seed": 11,
+    "seconds": 20.990388199687004,
+    "episodes": 50000,
+    "best_validation_reward": 0.3457801640033722,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.19940364360809326,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.3446822762489319,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.3453838527202606,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.3435423970222473,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.3457801640033722,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.3333619236946106,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "9e8831d5d9140f23ba1aa23d3f058da8fd779c8ca9e850b91a8d7d9648399a78",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "flywire",
+    "seed": 23,
+    "seconds": 22.38065529987216,
+    "episodes": 50000,
+    "best_validation_reward": 0.34846436977386475,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.20306584239006042,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.33923619985580444,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.34846436977386475,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.3429499864578247,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.34454962611198425,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.33949679136276245,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "9e8831d5d9140f23ba1aa23d3f058da8fd779c8ca9e850b91a8d7d9648399a78",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "flywire",
+    "seed": 47,
+    "seconds": 22.09143039956689,
+    "episodes": 50000,
+    "best_validation_reward": 0.34766319394111633,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.1898425668478012,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.3271658420562744,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.34766319394111633,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.34483665227890015,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.3436242341995239,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.34266430139541626,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "9e8831d5d9140f23ba1aa23d3f058da8fd779c8ca9e850b91a8d7d9648399a78",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "flywire",
+    "seed": 71,
+    "seconds": 21.05365759972483,
+    "episodes": 50000,
+    "best_validation_reward": 0.34962767362594604,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.18585911393165588,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.3395823836326599,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.34962767362594604,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.34258878231048584,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.34491345286369324,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.34561043977737427,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "9e8831d5d9140f23ba1aa23d3f058da8fd779c8ca9e850b91a8d7d9648399a78",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "flywire",
+    "seed": 101,
+    "seconds": 19.59229789953679,
+    "episodes": 50000,
+    "best_validation_reward": 0.34804725646972656,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.16109687089920044,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.33853018283843994,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.34804725646972656,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.34767571091651917,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.34339627623558044,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.3402322232723236,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "9e8831d5d9140f23ba1aa23d3f058da8fd779c8ca9e850b91a8d7d9648399a78",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "shuffled",
+    "seed": 11,
+    "seconds": 19.682159500196576,
+    "episodes": 50000,
+    "best_validation_reward": 0.35026323795318604,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.2045632004737854,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.3478250503540039,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.35026323795318604,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.3479406237602234,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.3446856439113617,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.33491864800453186,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "71bb3dbfc68e9bb78bea49a03259c99e4a9dc42809afcb30a3964fbd846de138",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "shuffled",
+    "seed": 23,
+    "seconds": 20.027448499575257,
+    "episodes": 50000,
+    "best_validation_reward": 0.34567952156066895,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.20803143084049225,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.34432071447372437,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.34567952156066895,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.3380271792411804,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.3446245789527893,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.3340110182762146,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "71bb3dbfc68e9bb78bea49a03259c99e4a9dc42809afcb30a3964fbd846de138",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "shuffled",
+    "seed": 47,
+    "seconds": 20.602445299737155,
+    "episodes": 50000,
+    "best_validation_reward": 0.34556007385253906,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.19725103676319122,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.3384769558906555,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.34556007385253906,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.3411702811717987,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.34019315242767334,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.33835092186927795,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "71bb3dbfc68e9bb78bea49a03259c99e4a9dc42809afcb30a3964fbd846de138",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "shuffled",
+    "seed": 71,
+    "seconds": 19.231610699556768,
+    "episodes": 50000,
+    "best_validation_reward": 0.349077969789505,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.1623840481042862,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.340386301279068,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.349077969789505,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.3302784264087677,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.332274466753006,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.3337412476539612,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "71bb3dbfc68e9bb78bea49a03259c99e4a9dc42809afcb30a3964fbd846de138",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "shuffled",
+    "seed": 101,
+    "seconds": 20.063968100585043,
+    "episodes": 50000,
+    "best_validation_reward": 0.35015568137168884,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.1885097622871399,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.33021941781044006,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.35015568137168884,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.3441643714904785,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.3451493978500366,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.3376697897911072,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "71bb3dbfc68e9bb78bea49a03259c99e4a9dc42809afcb30a3964fbd846de138",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "disconnected",
+    "seed": 11,
+    "seconds": 20.36721540056169,
+    "episodes": 50000,
+    "best_validation_reward": 0.34770771861076355,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.15879032015800476,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.3386520445346832,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.34770771861076355,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.34421074390411377,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.3385063111782074,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.33617812395095825,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "c8846df51a9f80705e5e8f011452d338870edb6acd9db33be44ed31c4d2f7fdc",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "disconnected",
+    "seed": 23,
+    "seconds": 21.26745990011841,
+    "episodes": 50000,
+    "best_validation_reward": 0.34798234701156616,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.18525150418281555,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.3181075155735016,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.3426517844200134,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.34798234701156616,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.33773118257522583,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.340392529964447,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "c8846df51a9f80705e5e8f011452d338870edb6acd9db33be44ed31c4d2f7fdc",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "disconnected",
+    "seed": 47,
+    "seconds": 19.46723120007664,
+    "episodes": 50000,
+    "best_validation_reward": 0.34348177909851074,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.2005842626094818,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.3298441469669342,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.3423616886138916,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.34348177909851074,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.33269375562667847,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.3315010070800781,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "c8846df51a9f80705e5e8f011452d338870edb6acd9db33be44ed31c4d2f7fdc",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "disconnected",
+    "seed": 71,
+    "seconds": 18.841419999487698,
+    "episodes": 50000,
+    "best_validation_reward": 0.3437706232070923,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.1726973056793213,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.32644253969192505,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.3437706232070923,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.34093642234802246,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.34173861145973206,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.3375820517539978,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "c8846df51a9f80705e5e8f011452d338870edb6acd9db33be44ed31c4d2f7fdc",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  },
+  {
+    "variant": "disconnected",
+    "seed": 101,
+    "seconds": 19.389992400072515,
+    "episodes": 50000,
+    "best_validation_reward": 0.3490098714828491,
+    "history": [
+      {
+        "steps": 8333,
+        "validation_reward": 0.172659769654274,
+        "exploration_rate": 0.8235576470588235
+      },
+      {
+        "steps": 16666,
+        "validation_reward": 0.34043166041374207,
+        "exploration_rate": 0.6470941176470588
+      },
+      {
+        "steps": 24999,
+        "validation_reward": 0.3490098714828491,
+        "exploration_rate": 0.47063058823529413
+      },
+      {
+        "steps": 33332,
+        "validation_reward": 0.3353384733200073,
+        "exploration_rate": 0.29416705882352945
+      },
+      {
+        "steps": 41665,
+        "validation_reward": 0.3391985297203064,
+        "exploration_rate": 0.11770352941176465
+      },
+      {
+        "steps": 49998,
+        "validation_reward": 0.3353050947189331,
+        "exploration_rate": 0.1
+      }
+    ],
+    "config_fingerprint": "ec5e87f451d1152c",
+    "training_fingerprint": "c8846df51a9f80705e5e8f011452d338870edb6acd9db33be44ed31c4d2f7fdc",
+    "architecture": [],
+    "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+    "observation_features": 32,
+    "study_config_fingerprint": "f00c8d82d09b9d66",
+    "study_config": {
+      "version": 1,
+      "scales": [
+        0.1,
+        0.3
+      ],
+      "seeds": [
+        11,
+        23,
+        47,
+        71,
+        101
+      ],
+      "steps": 50000,
+      "max_indexes": 3,
+      "budget_mb_at_sf01": 48.0,
+      "train_banks": 4,
+      "validation_banks": 2,
+      "test_banks": 4,
+      "ood_banks": 4,
+      "train_per_bank": 32,
+      "validation_per_bank": 16,
+      "test_per_bank": 16,
+      "ood_per_bank": 16,
+      "physical_per_split_scale": 4,
+      "physical_repeats": 3,
+      "hybrid_k": 8,
+      "storage_penalty": 0.02,
+      "write_penalty": 0.25,
+      "trace_windows": 6,
+      "trace_queries_per_window": 12
+    },
+    "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+  }
+]

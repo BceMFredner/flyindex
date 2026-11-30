@@ -1,0 +1,1794 @@
+[
+  {
+    "split": "test",
+    "context": 0,
+    "mask": 133,
+    "seconds": 0.3475808007642627,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 4,
+    "mask": 144,
+    "seconds": 0.31482210010290146,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 8,
+    "mask": 2049,
+    "seconds": 0.20138429943472147,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 12,
+    "mask": 144,
+    "seconds": 0.2715063998475671,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 16,
+    "mask": 16,
+    "seconds": 0.2109519001096487,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 20,
+    "mask": 160,
+    "seconds": 0.0391849996522069,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 24,
+    "mask": 2304,
+    "seconds": 0.09771749936044216,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 28,
+    "mask": 2052,
+    "seconds": 0.0546289999037981,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 32,
+    "mask": 2048,
+    "seconds": 0.007832299917936325,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 36,
+    "mask": 193,
+    "seconds": 0.19386550039052963,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 40,
+    "mask": 20,
+    "seconds": 0.18309570010751486,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 44,
+    "mask": 36,
+    "seconds": 0.09301650058478117,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 48,
+    "mask": 32,
+    "seconds": 0.0011250004172325134,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 52,
+    "mask": 36,
+    "seconds": 0.007944099605083466,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 56,
+    "mask": 16,
+    "seconds": 0.11097710020840168,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 60,
+    "mask": 224,
+    "seconds": 0.14151529967784882,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 1,
+    "mask": 20,
+    "seconds": 0.35668070055544376,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 5,
+    "mask": 2304,
+    "seconds": 0.23833120055496693,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 9,
+    "mask": 20,
+    "seconds": 0.01795210037380457,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 13,
+    "mask": 2432,
+    "seconds": 0.2322714002802968,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 17,
+    "mask": 16,
+    "seconds": 0.26994379982352257,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 21,
+    "mask": 144,
+    "seconds": 0.085831000469625,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 25,
+    "mask": 2048,
+    "seconds": 0.07565329968929291,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 29,
+    "mask": 160,
+    "seconds": 0.13630850054323673,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 33,
+    "mask": 32,
+    "seconds": 0.16277019958943129,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 37,
+    "mask": 32,
+    "seconds": 0.07945310045033693,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 41,
+    "mask": 20,
+    "seconds": 0.026170399971306324,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 45,
+    "mask": 260,
+    "seconds": 0.015308699570596218,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 49,
+    "mask": 16,
+    "seconds": 0.0430843997746706,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 53,
+    "mask": 16,
+    "seconds": 0.08420560043305159,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 57,
+    "mask": 2052,
+    "seconds": 0.045753199607133865,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 61,
+    "mask": 36,
+    "seconds": 0.01615549996495247,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 2,
+    "mask": 36,
+    "seconds": 0.3515812000259757,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 6,
+    "mask": 2052,
+    "seconds": 0.25672029983252287,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 10,
+    "mask": 36,
+    "seconds": 0.27678340021520853,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 14,
+    "mask": 1156,
+    "seconds": 0.20145019982010126,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 18,
+    "mask": 20,
+    "seconds": 0.20613349974155426,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 22,
+    "mask": 32,
+    "seconds": 0.19969290029257536,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 26,
+    "mask": 2176,
+    "seconds": 0.04385130014270544,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 30,
+    "mask": 32,
+    "seconds": 0.04452929925173521,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 34,
+    "mask": 36,
+    "seconds": 0.007904499769210815,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 38,
+    "mask": 288,
+    "seconds": 0.08036929927766323,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 42,
+    "mask": 32,
+    "seconds": 0.06858650036156178,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 46,
+    "mask": 32,
+    "seconds": 0.02505469974130392,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 50,
+    "mask": 32,
+    "seconds": 0.0745083000510931,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 54,
+    "mask": 2304,
+    "seconds": 0.05055330041795969,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 58,
+    "mask": 16,
+    "seconds": 0.05259010009467602,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 62,
+    "mask": 16,
+    "seconds": 0.14223009999841452,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 3,
+    "mask": 32,
+    "seconds": 0.35310519952327013,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 7,
+    "mask": 416,
+    "seconds": 0.2670020004734397,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 11,
+    "mask": 32,
+    "seconds": 0.2055791998282075,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 15,
+    "mask": 272,
+    "seconds": 0.19684260059148073,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 19,
+    "mask": 20,
+    "seconds": 0.017311200499534607,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 23,
+    "mask": 32,
+    "seconds": 0.02938659954816103,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 27,
+    "mask": 388,
+    "seconds": 0.24458179995417595,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 31,
+    "mask": 84,
+    "seconds": 0.19169529993087053,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 35,
+    "mask": 32,
+    "seconds": 0.19861510023474693,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 39,
+    "mask": 16,
+    "seconds": 0.05740450043231249,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 43,
+    "mask": 16,
+    "seconds": 0.06669710017740726,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 47,
+    "mask": 2304,
+    "seconds": 0.06300809979438782,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 51,
+    "mask": 16,
+    "seconds": 0.05576799996197224,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 55,
+    "mask": 2048,
+    "seconds": 0.05443740077316761,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 59,
+    "mask": 16,
+    "seconds": 0.06416840013116598,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 63,
+    "mask": 36,
+    "seconds": 0.106271100230515,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 0,
+    "mask": 1156,
+    "seconds": 0.3160811997950077,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 4,
+    "mask": 400,
+    "seconds": 0.20674870070070028,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 8,
+    "mask": 20,
+    "seconds": 0.19638440012931824,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 12,
+    "mask": 769,
+    "seconds": 0.14632469974458218,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 16,
+    "mask": 388,
+    "seconds": 0.044585900381207466,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 20,
+    "mask": 672,
+    "seconds": 0.19565710052847862,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 24,
+    "mask": 1029,
+    "seconds": 0.03467020019888878,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 28,
+    "mask": 2052,
+    "seconds": 0.12325880024582148,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 32,
+    "mask": 2432,
+    "seconds": 0.11926370020955801,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 36,
+    "mask": 2816,
+    "seconds": 0.12907719984650612,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 40,
+    "mask": 784,
+    "seconds": 0.11054049991071224,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 44,
+    "mask": 36,
+    "seconds": 0.12202909961342812,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 48,
+    "mask": 1156,
+    "seconds": 0.021131600253283978,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 52,
+    "mask": 1568,
+    "seconds": 0.031009799800813198,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 56,
+    "mask": 800,
+    "seconds": 0.018582900054752827,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 60,
+    "mask": 577,
+    "seconds": 0.058710900135338306,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 1,
+    "mask": 592,
+    "seconds": 0.32098300009965897,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 5,
+    "mask": 193,
+    "seconds": 0.19179639965295792,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 9,
+    "mask": 1600,
+    "seconds": 0.12474329955875874,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 13,
+    "mask": 704,
+    "seconds": 0.1847288003191352,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 17,
+    "mask": 656,
+    "seconds": 0.10474190022796392,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 21,
+    "mask": 1568,
+    "seconds": 0.10233410075306892,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 25,
+    "mask": 208,
+    "seconds": 0.10088510066270828,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 29,
+    "mask": 2816,
+    "seconds": 0.06584279984235764,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 33,
+    "mask": 1552,
+    "seconds": 0.025452500209212303,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 37,
+    "mask": 1664,
+    "seconds": 0.07290209922939539,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 41,
+    "mask": 133,
+    "seconds": 0.07175279967486858,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 45,
+    "mask": 672,
+    "seconds": 0.007788499817252159,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 49,
+    "mask": 641,
+    "seconds": 0.03380200080573559,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 53,
+    "mask": 1044,
+    "seconds": 0.022724399343132973,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 57,
+    "mask": 196,
+    "seconds": 0.007330800406634808,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 61,
+    "mask": 1540,
+    "seconds": 0.0035367999225854874,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 2,
+    "mask": 577,
+    "seconds": 0.3245251998305321,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 6,
+    "mask": 1600,
+    "seconds": 0.011017299257218838,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 10,
+    "mask": 1568,
+    "seconds": 0.2257083998993039,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 14,
+    "mask": 2432,
+    "seconds": 0.19032100029289722,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 18,
+    "mask": 592,
+    "seconds": 0.14031239971518517,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 22,
+    "mask": 1568,
+    "seconds": 0.04391200002282858,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 26,
+    "mask": 1600,
+    "seconds": 0.057325100526213646,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 30,
+    "mask": 1044,
+    "seconds": 0.18401340022683144,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 34,
+    "mask": 1568,
+    "seconds": 0.00039460044354200363,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 38,
+    "mask": 1664,
+    "seconds": 0.019657299853861332,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 42,
+    "mask": 1540,
+    "seconds": 0.08371729962527752,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 46,
+    "mask": 1029,
+    "seconds": 0.03591000009328127,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 50,
+    "mask": 32,
+    "seconds": 0.18140210025012493,
+    "configuration_requests": 224
+  },
+  {
+    "split": "ood",
+    "context": 54,
+    "mask": 2432,
+    "seconds": 0.02224049996584654,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 58,
+    "mask": 132,
+    "seconds": 0.13439369946718216,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 62,
+    "mask": 2432,
+    "seconds": 0.00034769997000694275,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 3,
+    "mask": 1568,
+    "seconds": 0.3271632995456457,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 7,
+    "mask": 1540,
+    "seconds": 0.2360121998935938,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 11,
+    "mask": 1537,
+    "seconds": 0.10687009990215302,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 15,
+    "mask": 3328,
+    "seconds": 0.18603840004652739,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 19,
+    "mask": 1540,
+    "seconds": 0.007576200179755688,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 23,
+    "mask": 1153,
+    "seconds": 0.11476009991019964,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 27,
+    "mask": 2816,
+    "seconds": 0.09748080000281334,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 31,
+    "mask": 1600,
+    "seconds": 0.06653939932584763,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 35,
+    "mask": 577,
+    "seconds": 0.00033850036561489105,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 39,
+    "mask": 2432,
+    "seconds": 0.13092839997261763,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 43,
+    "mask": 1044,
+    "seconds": 0.14474839996546507,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 47,
+    "mask": 1552,
+    "seconds": 0.12369420006871223,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 51,
+    "mask": 1552,
+    "seconds": 0.042199100367724895,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 55,
+    "mask": 2432,
+    "seconds": 0.0003653997555375099,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 59,
+    "mask": 1664,
+    "seconds": 0.040706099942326546,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 63,
+    "mask": 36,
+    "seconds": 0.1932343002408743,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 64,
+    "mask": 36,
+    "seconds": 0.3511182004585862,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 68,
+    "mask": 2432,
+    "seconds": 0.24900549929589033,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 72,
+    "mask": 32,
+    "seconds": 0.2109955996274948,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 76,
+    "mask": 1029,
+    "seconds": 0.2527286000549793,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 80,
+    "mask": 84,
+    "seconds": 0.0761649003252387,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 84,
+    "mask": 20,
+    "seconds": 0.08821120020002127,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 88,
+    "mask": 33,
+    "seconds": 0.2313409000635147,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 92,
+    "mask": 32,
+    "seconds": 0.024191499687731266,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 96,
+    "mask": 32,
+    "seconds": 0.06338389962911606,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 100,
+    "mask": 32,
+    "seconds": 0.020104000344872475,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 104,
+    "mask": 20,
+    "seconds": 0.028324699960649014,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 108,
+    "mask": 16,
+    "seconds": 0.02080949954688549,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 112,
+    "mask": 16,
+    "seconds": 0.0009689005091786385,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 116,
+    "mask": 132,
+    "seconds": 0.06042980030179024,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 120,
+    "mask": 160,
+    "seconds": 0.028553100302815437,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 124,
+    "mask": 133,
+    "seconds": 0.0873659998178482,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 65,
+    "mask": 1057,
+    "seconds": 0.33173649944365025,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 69,
+    "mask": 32,
+    "seconds": 0.26561969984322786,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 73,
+    "mask": 16,
+    "seconds": 0.2755738999694586,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 77,
+    "mask": 32,
+    "seconds": 0.19900119956582785,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 81,
+    "mask": 129,
+    "seconds": 0.12891560047864914,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 85,
+    "mask": 2048,
+    "seconds": 0.09512950014322996,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 89,
+    "mask": 33,
+    "seconds": 0.05971959978342056,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 93,
+    "mask": 260,
+    "seconds": 0.05586269963532686,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 97,
+    "mask": 2049,
+    "seconds": 0.03281790018081665,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 101,
+    "mask": 20,
+    "seconds": 0.20656840037554502,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 105,
+    "mask": 261,
+    "seconds": 0.1562925996258855,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 109,
+    "mask": 20,
+    "seconds": 0.1268122997134924,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 113,
+    "mask": 416,
+    "seconds": 0.06360429991036654,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 117,
+    "mask": 144,
+    "seconds": 0.03413259983062744,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 121,
+    "mask": 272,
+    "seconds": 0.1370242005214095,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 125,
+    "mask": 32,
+    "seconds": 0.070711400359869,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 66,
+    "mask": 36,
+    "seconds": 0.33068819995969534,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 70,
+    "mask": 784,
+    "seconds": 0.25779519975185394,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 74,
+    "mask": 20,
+    "seconds": 0.10785320028662682,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 78,
+    "mask": 32,
+    "seconds": 0.22666340041905642,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 82,
+    "mask": 16,
+    "seconds": 0.011913900263607502,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 86,
+    "mask": 2052,
+    "seconds": 0.03933839965611696,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 90,
+    "mask": 144,
+    "seconds": 0.1574503993615508,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 94,
+    "mask": 32,
+    "seconds": 0.19612940028309822,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 98,
+    "mask": 272,
+    "seconds": 0.14753610081970692,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 102,
+    "mask": 16,
+    "seconds": 0.0050178999081254005,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 106,
+    "mask": 288,
+    "seconds": 0.1453753998503089,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 110,
+    "mask": 36,
+    "seconds": 0.06967039965093136,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 114,
+    "mask": 32,
+    "seconds": 0.0009695999324321747,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 118,
+    "mask": 32,
+    "seconds": 0.0011566998437047005,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 122,
+    "mask": 32,
+    "seconds": 0.0009563993662595749,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 126,
+    "mask": 32,
+    "seconds": 0.06246860045939684,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 67,
+    "mask": 272,
+    "seconds": 0.329046200029552,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 71,
+    "mask": 20,
+    "seconds": 0.13169340044260025,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 75,
+    "mask": 160,
+    "seconds": 0.2708425996825099,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 79,
+    "mask": 260,
+    "seconds": 0.0126872006803751,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 83,
+    "mask": 32,
+    "seconds": 0.2261222004890442,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 87,
+    "mask": 288,
+    "seconds": 0.08621260058134794,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 91,
+    "mask": 272,
+    "seconds": 0.09658339992165565,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 95,
+    "mask": 416,
+    "seconds": 0.20297389943152666,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 99,
+    "mask": 32,
+    "seconds": 0.1245023999363184,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 103,
+    "mask": 33,
+    "seconds": 0.09458580054342747,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 107,
+    "mask": 16,
+    "seconds": 0.12332940008491278,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 111,
+    "mask": 16,
+    "seconds": 0.058449599891901016,
+    "configuration_requests": 224
+  },
+  {
+    "split": "test",
+    "context": 115,
+    "mask": 400,
+    "seconds": 0.06338979955762625,
+    "configuration_requests": 72
+  },
+  {
+    "split": "test",
+    "context": 119,
+    "mask": 36,
+    "seconds": 0.05450409930199385,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 123,
+    "mask": 20,
+    "seconds": 0.06760769989341497,
+    "configuration_requests": 147
+  },
+  {
+    "split": "test",
+    "context": 127,
+    "mask": 288,
+    "seconds": 0.0006369994953274727,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 64,
+    "mask": 16,
+    "seconds": 0.3428090997040272,
+    "configuration_requests": 224
+  },
+  {
+    "split": "ood",
+    "context": 68,
+    "mask": 672,
+    "seconds": 0.2607993995770812,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 72,
+    "mask": 1044,
+    "seconds": 0.18149380013346672,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 76,
+    "mask": 32,
+    "seconds": 0.24860650021582842,
+    "configuration_requests": 224
+  },
+  {
+    "split": "ood",
+    "context": 80,
+    "mask": 545,
+    "seconds": 0.14494650065898895,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 84,
+    "mask": 1540,
+    "seconds": 0.13118659984320402,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 88,
+    "mask": 2624,
+    "seconds": 0.2253714008256793,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 92,
+    "mask": 1537,
+    "seconds": 0.08254770003259182,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 96,
+    "mask": 592,
+    "seconds": 0.11761690024286509,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 100,
+    "mask": 896,
+    "seconds": 0.09520499967038631,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 104,
+    "mask": 97,
+    "seconds": 0.007541200146079063,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 108,
+    "mask": 1792,
+    "seconds": 0.044415900483727455,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 112,
+    "mask": 1552,
+    "seconds": 0.0880664000287652,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 116,
+    "mask": 1184,
+    "seconds": 0.0380426999181509,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 120,
+    "mask": 16,
+    "seconds": 0.08328790031373501,
+    "configuration_requests": 224
+  },
+  {
+    "split": "ood",
+    "context": 124,
+    "mask": 769,
+    "seconds": 0.039067200385034084,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 65,
+    "mask": 36,
+    "seconds": 0.3384988000616431,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 69,
+    "mask": 16,
+    "seconds": 0.24383539985865355,
+    "configuration_requests": 224
+  },
+  {
+    "split": "ood",
+    "context": 73,
+    "mask": 1568,
+    "seconds": 0.1879987996071577,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 77,
+    "mask": 1552,
+    "seconds": 0.22664459981024265,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 81,
+    "mask": 2304,
+    "seconds": 0.20516240037977695,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 85,
+    "mask": 2176,
+    "seconds": 0.20074080023914576,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 89,
+    "mask": 656,
+    "seconds": 0.07939720060676336,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 93,
+    "mask": 1156,
+    "seconds": 0.11108519975095987,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 97,
+    "mask": 641,
+    "seconds": 0.09901820030063391,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 101,
+    "mask": 32,
+    "seconds": 0.13802130054682493,
+    "configuration_requests": 224
+  },
+  {
+    "split": "ood",
+    "context": 105,
+    "mask": 2052,
+    "seconds": 0.09988840017467737,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 109,
+    "mask": 2816,
+    "seconds": 0.11809569969773293,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 113,
+    "mask": 193,
+    "seconds": 0.01160889957100153,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 117,
+    "mask": 196,
+    "seconds": 0.011492199264466763,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 121,
+    "mask": 1600,
+    "seconds": 0.03304369933903217,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 125,
+    "mask": 1552,
+    "seconds": 0.02263540029525757,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 66,
+    "mask": 1092,
+    "seconds": 0.32559499982744455,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 70,
+    "mask": 20,
+    "seconds": 0.24154369998723269,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 74,
+    "mask": 1156,
+    "seconds": 0.14148209989070892,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 78,
+    "mask": 2304,
+    "seconds": 0.2057031001895666,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 82,
+    "mask": 2432,
+    "seconds": 0.07136920001357794,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 86,
+    "mask": 1552,
+    "seconds": 0.05552299972623587,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 90,
+    "mask": 608,
+    "seconds": 0.11994959972798824,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 94,
+    "mask": 32,
+    "seconds": 0.1694761998951435,
+    "configuration_requests": 224
+  },
+  {
+    "split": "ood",
+    "context": 98,
+    "mask": 608,
+    "seconds": 0.05906769912689924,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 102,
+    "mask": 1156,
+    "seconds": 0.05162049923092127,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 106,
+    "mask": 20,
+    "seconds": 0.03198959957808256,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 110,
+    "mask": 2049,
+    "seconds": 0.08725200034677982,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 114,
+    "mask": 1540,
+    "seconds": 0.01626729965209961,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 118,
+    "mask": 672,
+    "seconds": 0.023446399718523026,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 122,
+    "mask": 1044,
+    "seconds": 0.033037000335752964,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 126,
+    "mask": 1600,
+    "seconds": 0.06034239940345287,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 67,
+    "mask": 1540,
+    "seconds": 0.32653799932450056,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 71,
+    "mask": 672,
+    "seconds": 0.24550800025463104,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 75,
+    "mask": 33,
+    "seconds": 0.04152949992567301,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 79,
+    "mask": 16,
+    "seconds": 0.2678971001878381,
+    "configuration_requests": 224
+  },
+  {
+    "split": "ood",
+    "context": 83,
+    "mask": 641,
+    "seconds": 0.08748640026897192,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 87,
+    "mask": 2816,
+    "seconds": 0.2292440002784133,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 91,
+    "mask": 1092,
+    "seconds": 0.0003469996154308319,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 95,
+    "mask": 672,
+    "seconds": 0.04216280020773411,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 99,
+    "mask": 16,
+    "seconds": 0.13884119968861341,
+    "configuration_requests": 224
+  },
+  {
+    "split": "ood",
+    "context": 103,
+    "mask": 1568,
+    "seconds": 0.11330190021544695,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 107,
+    "mask": 1552,
+    "seconds": 0.11382000055164099,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 111,
+    "mask": 36,
+    "seconds": 0.12454000022262335,
+    "configuration_requests": 147
+  },
+  {
+    "split": "ood",
+    "context": 115,
+    "mask": 1092,
+    "seconds": 0.01670360006392002,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 119,
+    "mask": 592,
+    "seconds": 0.10292540024966002,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 123,
+    "mask": 577,
+    "seconds": 0.033862700685858727,
+    "configuration_requests": 72
+  },
+  {
+    "split": "ood",
+    "context": 127,
+    "mask": 208,
+    "seconds": 0.008098199963569641,
+    "configuration_requests": 72
+  }
+]

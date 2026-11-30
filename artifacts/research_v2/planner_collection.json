@@ -1,0 +1,201 @@
+{
+  "signature": "f198be7e5515fc6e7e591e2d5432780adbb012e79909931e8b59d90573ea0d74",
+  "measurements": [
+    {
+      "scale": 0.1,
+      "bank": "train_0",
+      "seconds": 0.7724659936502576,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.1,
+      "bank": "train_1",
+      "seconds": 0.7385763041675091,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.1,
+      "bank": "train_2",
+      "seconds": 0.7777429074048996,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.1,
+      "bank": "train_3",
+      "seconds": 0.7352794976904988,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.1,
+      "bank": "validation_0",
+      "seconds": 0.7302956040948629,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.1,
+      "bank": "validation_1",
+      "seconds": 0.7315239040181041,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.1,
+      "bank": "test_0",
+      "seconds": 0.7811421072110534,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.1,
+      "bank": "test_1",
+      "seconds": 0.7406172044575214,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.1,
+      "bank": "test_2",
+      "seconds": 0.7415376026183367,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.1,
+      "bank": "test_3",
+      "seconds": 0.7315017944201827,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.1,
+      "bank": "ood_0",
+      "seconds": 0.7582946000620723,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.1,
+      "bank": "ood_1",
+      "seconds": 0.7946331053972244,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.1,
+      "bank": "ood_2",
+      "seconds": 0.7403684034943581,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.1,
+      "bank": "ood_3",
+      "seconds": 0.7408225992694497,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "train_0",
+      "seconds": 0.757614403963089,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "train_1",
+      "seconds": 0.7522193994373083,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "train_2",
+      "seconds": 0.7757805921137333,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "train_3",
+      "seconds": 0.7534266961738467,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "validation_0",
+      "seconds": 0.7465742016211152,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "validation_1",
+      "seconds": 0.7525161961093545,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "test_0",
+      "seconds": 0.7409649062901735,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "test_1",
+      "seconds": 0.7367948023602366,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "test_2",
+      "seconds": 0.7694395063444972,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "test_3",
+      "seconds": 0.7411097008734941,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "ood_0",
+      "seconds": 0.7729043019935489,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "ood_1",
+      "seconds": 0.752499908208847,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "ood_2",
+      "seconds": 0.7418718049302697,
+      "explain_calls": 1840,
+      "configurations": 230
+    },
+    {
+      "scale": 0.3,
+      "bank": "ood_3",
+      "seconds": 0.7416792903095484,
+      "explain_calls": 1840,
+      "configurations": 230
+    }
+  ]
+}

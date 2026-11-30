@@ -1,0 +1,57 @@
+{
+  "characters_with_spaces": 33846,
+  "required_character_range": [
+    20000,
+    40000
+  ],
+  "length_ok": true,
+  "russian_abstract_characters": 1743,
+  "english_abstract_characters": 1847,
+  "abstracts_at_least_1000_characters": true,
+  "references_count": 20,
+  "reference_count_ok": true,
+  "reference_urls": [
+    "https://proceedings.neurips.cc/paper_files/paper/2021/hash/f514cec81cb148559cf475e7426eed5e-Abstract.html",
+    "https://doi.org/10.1038/s41586-024-07558-y",
+    "https://doi.org/10.1016/j.cell.2024.03.016",
+    "https://doi.org/10.1214/aos/1176344552",
+    "https://doi.org/10.1038/s41586-020-2649-2",
+    "https://doi.org/10.3389/fnbeh.2017.00008",
+    "https://doi.org/10.14778/3407790.3407832",
+    "https://doi.org/10.48786/edbt.2022.06",
+    "https://doi.org/10.1145/3340531.3412106",
+    "https://doi.org/10.1162/089976602760407955",
+    "https://doi.org/10.1038/nature14236",
+    "https://www.jmlr.org/papers/v22/20-1364.html",
+    "https://doi.org/10.1038/s41586-024-07686-5",
+    "https://doi.org/10.1109/ICDE.2019.00113",
+    "https://doi.org/10.1038/s41586-024-07763-9",
+    "https://doi.org/10.1016/j.neunet.2019.03.005",
+    "https://doi.org/10.1109/ICDE.2000.839397",
+    "https://doi.org/10.1038/s41592-019-0686-2",
+    "https://arxiv.org/abs/2507.23084",
+    "https://doi.org/10.14778/3654621.3654622"
+  ],
+  "foreign_language_reference_fraction": 1.0,
+  "all_references_cited_in_text": true,
+  "paper_size_mm": [
+    210,
+    297
+  ],
+  "font": "Times New Roman",
+  "font_size_pt": 12,
+  "line_spacing": 1,
+  "first_line_indent_mm": 1.25,
+  "indent_note": "Literal 1.25 mm in the supplied journal rules; author should confirm whether the journal intended 1.25 cm.",
+  "bilingual_figure_captions": true,
+  "bilingual_table_captions": true,
+  "author_fields_complete": false,
+  "ready_to_submit": false,
+  "remaining_author_work": [
+    "fill author identities and affiliations",
+    "verify UDC",
+    "review bibliography punctuation and Chicago/GOST conversion",
+    "review content and journal-specific editorial requirements",
+    "confirm funding statement or remove placeholder"
+  ]
+}

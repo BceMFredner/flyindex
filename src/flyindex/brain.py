@@ -15,6 +15,17 @@ from .config import ROOT, save_json
 
 MODEL_VERSION = 1
 
+def event_arrivals(outgoing,spikes):
+    """Sum only firing source columns of a CSC matrix; same synaptic operator."""
+    if outgoing.nnz==0:
+        return np.zeros(outgoing.shape[0],dtype=np.float32)
+    sources=np.flatnonzero(spikes)
+    if not len(sources):
+        return np.zeros(outgoing.shape[0],dtype=np.float32)
+    # The simulation produces binary spikes. A general weighted vector is also
+    # supported, making this operator directly testable against matrix @ vector.
+    return np.asarray(outgoing[:,sources]@spikes[sources],dtype=np.float32).ravel()
+
 def linear_lif_step(v, g, refractory, arrivals, dt=1.0):
     """Exact subthreshold integration with exponentially decaying synaptic drive.
 
@@ -33,9 +44,12 @@ def linear_lif_step(v, g, refractory, arrivals, dt=1.0):
     return v, g, refractory
 
 class FlyBrain:
-    def __init__(self, config, variant='flywire'):
+    def __init__(self, config, variant='flywire', *, propagation='dense'):
         self.config=config
         self.variant=variant
+        if propagation not in ('dense','event'):
+            raise ValueError(propagation)
+        self.propagation=propagation
         data=ROOT/'data/connectome'
         source=json.loads((data/'source.json').read_text())
         neurons=pd.read_csv(data/'Completeness_783.csv',index_col=0)
@@ -58,6 +72,7 @@ class FlyBrain:
         self.matrix.eliminate_zeros()
         if variant=='disconnected':
             self.matrix=sparse.csr_matrix((self.n,self.n),dtype=np.float32)
+        self.outgoing=self.matrix.tocsc() if propagation=='event' else None
         rng=np.random.default_rng(config.brain_seed)
         self.sensors=rng.choice(self.n,min(config.sensor_neurons,self.n),replace=False)
         self.sensor_dims=np.arange(len(self.sensors))%13
@@ -66,7 +81,8 @@ class FlyBrain:
         self.pool_sizes=np.maximum(np.bincount(self.pool,minlength=config.readout_neurons),1)
         self.root_ids=neurons.index.to_numpy()
         self.metadata={'variant':variant,'neurons':self.n,'nonzero_connections':int(self.matrix.nnz),'positive_connections':int((self.matrix.data>0).sum()),'negative_connections':int((self.matrix.data<0).sum()),'source_commit':source['commit'],'source_files':source['files'],'model_version':MODEL_VERSION,'dt_ms':config.dt_ms,'duration_ms':config.brain_ms,'parameters':{'v_rest_mv':-52,'v_reset_mv':-52,'v_threshold_mv':-45,'tau_membrane_ms':20,'tau_synapse_ms':5,'refractory_ms':2.2,'delay_ms':1.8,'weight_per_synapse_mv':0.275},'sensor_flywire_ids':[str(i) for i in self.root_ids[self.sensors]],'input_interface':'arbitrary seeded neurons; Poisson stimulation; no anatomical sensory mapping','readout':'seeded population means of firing rates and membrane potentials'}
-        print(f'{variant}: {self.n:,} neurons; {self.matrix.nnz:,} signed nonzero connections',flush=True)
+        self.metadata['propagation']=propagation
+        print(f'{variant}: {self.n:,} neurons; {self.matrix.nnz:,} signed nonzero connections; propagation={propagation}',flush=True)
 
     def encode(self, context):
         c=self.config
@@ -84,7 +100,7 @@ class FlyBrain:
         spikes=np.zeros((delay,self.n),dtype=np.float32)
         counts=np.zeros(self.n,dtype=np.float32)
         for t in range(steps):
-            arrivals=self.matrix @ spikes[t%delay]
+            arrivals=event_arrivals(self.outgoing,spikes[t%delay]) if self.propagation=='event' else self.matrix @ spikes[t%delay]
             v,g,refractory=linear_lif_step(v,g,refractory,arrivals,c.dt_ms)
             stimulation=rng.random(len(self.sensors))<probability
             v[self.sensors[stimulation]]+=np.float32(0.275*250)

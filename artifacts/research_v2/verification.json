@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "unit_tests_passed": 36,
+  "dependency_check": "passed",
+  "source_hash_check": "passed",
+  "optimizer_measurements": 51520,
+  "heldout_decision_rows": 19456,
+  "physical_query_measurements": 2832,
+  "live_trace_windows": 144,
+  "live_trace_queries": 1728,
+  "models": 20,
+  "main_database_rows_unchanged": true,
+  "main_database_indexes_unchanged": [
+    "fi_customers_region",
+    "fi_items_product_id",
+    "fi_orders_customer_id_created_day"
+  ],
+  "research_indexes_cleaned_up": true,
+  "core_hybrid_cli": "8 live configurations / 96 EXPLAIN calls; physical indexes preserved",
+  "manuscript_characters": 33846,
+  "manuscript_references": 20,
+  "free_gib": {
+    "C:/": 19.58349609375,
+    "E:/": 35.241241455078125
+  },
+  "post_report_hash_recheck": "passed"
+}

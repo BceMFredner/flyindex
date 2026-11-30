@@ -16,8 +16,16 @@ def main():
     for name in ('doctor','start-db','stop-db','prepare','encode','run','report'):
         sub.add_parser(name)
     rec=sub.add_parser('recommend');rec.add_argument('workload',nargs='?',default='workloads/example.json');rec.add_argument('--apply',action='store_true')
+    rec.add_argument('--solver',choices=['event','dense'],default='event',help='Synaptic propagation operator; event is the accelerated version')
+    rec.add_argument('--verify-topk',type=int,default=0,help='Verify at least two ranked configurations using live HypoPG; 0 disables verification')
+    study=sub.add_parser('research',help='Isolated TPC-H-derived research V2; preserves original artifacts')
+    study.add_argument('stage',nargs='?',default='run',choices=['run','prepare','encode','train','evaluate','measure','dynamic','report'])
     args=p.parse_args()
     directories()
+    if args.command=='research':
+        from .research import run
+        run(args.stage)
+        return
     path=__import__('pathlib').Path(args.config) if args.config else ROOT/'artifacts/config.json'
     values=json.loads(path.read_text(encoding='utf-8-sig')) if path.exists() else {}
     if 'seeds' in values:
@@ -58,11 +66,11 @@ def main():
     elif args.command=='recommend':
         from .deployment import recommend
         from pathlib import Path
-        if args.apply:
+        if args.apply or args.verify_topk:
             from .database import start
             start(c)
         workload=json.loads(Path(args.workload).read_text(encoding='utf-8-sig'))
-        recommend(c,workload,apply=args.apply)
+        recommend(c,workload,apply=args.apply,propagation=args.solver,verify_topk=args.verify_topk)
 
 if __name__=='__main__':
     main()

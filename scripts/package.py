@@ -17,15 +17,14 @@ def project_files() -> list[Path]:
     """Include tracked and new files, respecting .gitignore for new files."""
     try:
         result = subprocess.run(
-            ["git", "ls-files", "--cached", "--others", "--exclude-standard", "-z"],
+            ["git", "-c", f"safe.directory={ROOT.as_posix()}", "ls-files", "--cached", "--others", "--exclude-standard", "-z"],
             cwd=ROOT,
             check=True,
             capture_output=True,
         )
     except (FileNotFoundError, subprocess.CalledProcessError) as exc:
-        raise SystemExit(
-            "Git repository required. Run 'git init -b main' in the project root first."
-        ) from exc
+        reason = exc.stderr.decode("utf-8", errors="replace").strip() if isinstance(exc, subprocess.CalledProcessError) else str(exc)
+        raise SystemExit("Cannot list publication files with Git: " + reason) from exc
 
     excluded = {ARCHIVE.name, CHECKSUM.name}
     names = {name.decode("utf-8") for name in result.stdout.split(b"\0") if name}
@@ -43,7 +42,14 @@ def project_files() -> list[Path]:
 
 
 def main() -> None:
+    from check_publication import audit_files, research_integrity
+
     files = project_files()
+    findings = audit_files(files) + research_integrity()
+    if findings:
+        for name, reason in findings:
+            print(f"{name}: {reason}")
+        raise SystemExit("Publication checks failed; the previous archive was preserved.")
     temporary = ROOT / ".tmp"
     temporary.mkdir(exist_ok=True)
     # Keep the previous archive until the replacement has been validated.
@@ -65,7 +71,7 @@ def main() -> None:
         with staged.open("rb") as source:
             digest = hashlib.file_digest(source, "sha256").hexdigest()
         staged.replace(ARCHIVE)
-        CHECKSUM.write_text(f"{digest}  {ARCHIVE.name}\n", encoding="ascii")
+        CHECKSUM.write_text(f"{digest}  {ARCHIVE.name}\n", encoding="ascii", newline="\n")
     print(f"Created {ARCHIVE.name}: {len(files)} files, {ARCHIVE.stat().st_size / 2**20:.2f} MiB")
     print(f"SHA-256: {digest}")
 

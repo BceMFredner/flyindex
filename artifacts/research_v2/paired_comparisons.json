@@ -1,0 +1,218 @@
+[
+  {
+    "split": "test",
+    "method": "flywire_hybrid8",
+    "reference": "flywire",
+    "metric": "reward",
+    "mean_difference": 0.012758786207996309,
+    "ci95_low": 0.009818319995247293,
+    "ci95_high": 0.016948969991353802,
+    "bootstrap_draws": 2000,
+    "paired_rows": 640,
+    "seed_count": 5,
+    "parameter_banks_per_scale": {
+      "0.1": 4,
+      "0.3": 4
+    },
+    "bank_resampling": "joint across scales, preserving repeated SQL parameters",
+    "interpretation": "conditional on fixed TPC-H databases, input mapping and parameter banks; intervals are not general-purpose superiority tests"
+  },
+  {
+    "split": "test",
+    "method": "flywire_hybrid8",
+    "reference": "dqn_mlp_hybrid8",
+    "metric": "reward",
+    "mean_difference": -0.001083857472985983,
+    "ci95_low": -0.0021142189274542043,
+    "ci95_high": -0.0004084774653892964,
+    "bootstrap_draws": 2000,
+    "paired_rows": 640,
+    "seed_count": 5,
+    "parameter_banks_per_scale": {
+      "0.1": 4,
+      "0.3": 4
+    },
+    "bank_resampling": "joint across scales, preserving repeated SQL parameters",
+    "interpretation": "conditional on fixed TPC-H databases, input mapping and parameter banks; intervals are not general-purpose superiority tests"
+  },
+  {
+    "split": "test",
+    "method": "flywire",
+    "reference": "shuffled",
+    "metric": "reward",
+    "mean_difference": 0.001984116161474959,
+    "ci95_low": -0.00310620917589404,
+    "ci95_high": 0.007416681027971199,
+    "bootstrap_draws": 2000,
+    "paired_rows": 640,
+    "seed_count": 5,
+    "parameter_banks_per_scale": {
+      "0.1": 4,
+      "0.3": 4
+    },
+    "bank_resampling": "joint across scales, preserving repeated SQL parameters",
+    "interpretation": "conditional on fixed TPC-H databases, input mapping and parameter banks; intervals are not general-purpose superiority tests"
+  },
+  {
+    "split": "test",
+    "method": "flywire",
+    "reference": "disconnected",
+    "metric": "reward",
+    "mean_difference": 0.0012001430965028715,
+    "ci95_low": -0.0039002838166197758,
+    "ci95_high": 0.00623838954576058,
+    "bootstrap_draws": 2000,
+    "paired_rows": 640,
+    "seed_count": 5,
+    "parameter_banks_per_scale": {
+      "0.1": 4,
+      "0.3": 4
+    },
+    "bank_resampling": "joint across scales, preserving repeated SQL parameters",
+    "interpretation": "conditional on fixed TPC-H databases, input mapping and parameter banks; intervals are not general-purpose superiority tests"
+  },
+  {
+    "split": "test",
+    "method": "dqn_mlp_hybrid8",
+    "reference": "random_hybrid8",
+    "metric": "reward",
+    "mean_difference": 0.10386733282648493,
+    "ci95_low": 0.09459800314900349,
+    "ci95_high": 0.11182003327150597,
+    "bootstrap_draws": 2000,
+    "paired_rows": 640,
+    "seed_count": 5,
+    "parameter_banks_per_scale": {
+      "0.1": 4,
+      "0.3": 4
+    },
+    "bank_resampling": "joint across scales, preserving repeated SQL parameters",
+    "interpretation": "conditional on fixed TPC-H databases, input mapping and parameter banks; intervals are not general-purpose superiority tests"
+  },
+  {
+    "split": "test",
+    "method": "hyrise_drop_adapter",
+    "reference": "greedy",
+    "metric": "reward",
+    "mean_difference": -0.03989800752606243,
+    "ci95_low": -0.04450122709386051,
+    "ci95_high": -0.03643526555970311,
+    "bootstrap_draws": 2000,
+    "paired_rows": 128,
+    "seed_count": 1,
+    "parameter_banks_per_scale": {
+      "0.1": 4,
+      "0.3": 4
+    },
+    "bank_resampling": "joint across scales, preserving repeated SQL parameters",
+    "interpretation": "conditional on fixed TPC-H databases, input mapping and parameter banks; intervals are not general-purpose superiority tests"
+  },
+  {
+    "split": "ood",
+    "method": "flywire_hybrid8",
+    "reference": "flywire",
+    "metric": "reward",
+    "mean_difference": 0.035497001104886294,
+    "ci95_low": 0.02861457401449115,
+    "ci95_high": 0.04396430038322247,
+    "bootstrap_draws": 2000,
+    "paired_rows": 640,
+    "seed_count": 5,
+    "parameter_banks_per_scale": {
+      "0.1": 4,
+      "0.3": 4
+    },
+    "bank_resampling": "joint across scales, preserving repeated SQL parameters",
+    "interpretation": "conditional on fixed TPC-H databases, input mapping and parameter banks; intervals are not general-purpose superiority tests"
+  },
+  {
+    "split": "ood",
+    "method": "flywire_hybrid8",
+    "reference": "dqn_mlp_hybrid8",
+    "metric": "reward",
+    "mean_difference": 0.00483563811321801,
+    "ci95_low": 0.0016791881436074632,
+    "ci95_high": 0.00821936072229619,
+    "bootstrap_draws": 2000,
+    "paired_rows": 640,
+    "seed_count": 5,
+    "parameter_banks_per_scale": {
+      "0.1": 4,
+      "0.3": 4
+    },
+    "bank_resampling": "joint across scales, preserving repeated SQL parameters",
+    "interpretation": "conditional on fixed TPC-H databases, input mapping and parameter banks; intervals are not general-purpose superiority tests"
+  },
+  {
+    "split": "ood",
+    "method": "flywire",
+    "reference": "shuffled",
+    "metric": "reward",
+    "mean_difference": -0.0013151363109500367,
+    "ci95_low": -0.011410622922812764,
+    "ci95_high": 0.00868174667245512,
+    "bootstrap_draws": 2000,
+    "paired_rows": 640,
+    "seed_count": 5,
+    "parameter_banks_per_scale": {
+      "0.1": 4,
+      "0.3": 4
+    },
+    "bank_resampling": "joint across scales, preserving repeated SQL parameters",
+    "interpretation": "conditional on fixed TPC-H databases, input mapping and parameter banks; intervals are not general-purpose superiority tests"
+  },
+  {
+    "split": "ood",
+    "method": "flywire",
+    "reference": "disconnected",
+    "metric": "reward",
+    "mean_difference": 0.003670472514932046,
+    "ci95_low": -0.005638598057084888,
+    "ci95_high": 0.014987567813609529,
+    "bootstrap_draws": 2000,
+    "paired_rows": 640,
+    "seed_count": 5,
+    "parameter_banks_per_scale": {
+      "0.1": 4,
+      "0.3": 4
+    },
+    "bank_resampling": "joint across scales, preserving repeated SQL parameters",
+    "interpretation": "conditional on fixed TPC-H databases, input mapping and parameter banks; intervals are not general-purpose superiority tests"
+  },
+  {
+    "split": "ood",
+    "method": "dqn_mlp_hybrid8",
+    "reference": "random_hybrid8",
+    "metric": "reward",
+    "mean_difference": 0.1057672475824802,
+    "ci95_low": 0.08933104728118905,
+    "ci95_high": 0.1217944486582064,
+    "bootstrap_draws": 2000,
+    "paired_rows": 640,
+    "seed_count": 5,
+    "parameter_banks_per_scale": {
+      "0.1": 4,
+      "0.3": 4
+    },
+    "bank_resampling": "joint across scales, preserving repeated SQL parameters",
+    "interpretation": "conditional on fixed TPC-H databases, input mapping and parameter banks; intervals are not general-purpose superiority tests"
+  },
+  {
+    "split": "ood",
+    "method": "hyrise_drop_adapter",
+    "reference": "greedy",
+    "metric": "reward",
+    "mean_difference": -0.006012842271502452,
+    "ci95_low": -0.007384253074894789,
+    "ci95_high": -0.004933150144552208,
+    "bootstrap_draws": 2000,
+    "paired_rows": 128,
+    "seed_count": 1,
+    "parameter_banks_per_scale": {
+      "0.1": 4,
+      "0.3": 4
+    },
+    "bank_resampling": "joint across scales, preserving repeated SQL parameters",
+    "interpretation": "conditional on fixed TPC-H databases, input mapping and parameter banks; intervals are not general-purpose superiority tests"
+  }
+]

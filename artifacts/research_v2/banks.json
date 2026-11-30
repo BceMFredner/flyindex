@@ -1,0 +1,800 @@
+[
+  {
+    "id": "train_0",
+    "split": "train",
+    "index": 0,
+    "seed": 2001,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='FURNITURE' AND o_orderdate<DATE '1993-01-25' AND l_shipdate>DATE '1993-01-25'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1993-01-25' AND o_orderdate<DATE '1993-04-03'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1993-01-25' AND l_shipdate<DATE '1994-01-25'\nAND l_discount BETWEEN 0.02 AND 0.04 AND l_quantity<18",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1993-01-25' AND o_orderdate<DATE '1993-04-03' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('MAIL','AIR') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1993-01-25' AND l_receiptdate<DATE '1994-01-25' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1993-01-25' AND l_shipdate<DATE '1993-04-03'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#23' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#12' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#45' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('25','24','12','27','19','14','34') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('25','24','12','27','19','14','34'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "c5c77fe1d026165691297ab18c608949ee77a2af1740bd345b939f03301ee77c",
+      "05db3c4899292b716424e73b74ec1fce5996c426dbd30f895037f6592648f938",
+      "cd54edad0e2fc914f65840e93e1b7b04f09165c0c4acb1c1c83cc5b877416c91",
+      "6c69683a244067b3dbeed865b753aa8c2284e20003eb2fb0c3178893848ed9b2",
+      "9f6296eb105f9079c8f3911e17f50cf7b919f5ee713458bd273e3bdfebef8dc6",
+      "f698dabb2137663e725e439ba20bf0218547a06dc807e8fc950255eb7ac7db6e",
+      "8b96064060fc6b33895915571e3cf4df8ccd8a056d7af1a8ce387fac5a06cdfb",
+      "275c19467176a5d3d46cf9818055cb275374a91db7dfb561eb3403f0433a4840"
+    ],
+    "descriptors": [
+      0.1863013698630137,
+      0.3,
+      0.36
+    ],
+    "parameters": {
+      "start": "1993-01-25",
+      "end": "1993-04-03",
+      "width_days": 68,
+      "discount": 0.03,
+      "quantity": 18,
+      "segment": "FURNITURE",
+      "shipmodes": [
+        "MAIL",
+        "AIR"
+      ],
+      "brands": [
+        "Brand#23",
+        "Brand#12",
+        "Brand#45"
+      ],
+      "country_codes": [
+        "25",
+        "24",
+        "12",
+        "27",
+        "19",
+        "14",
+        "34"
+      ]
+    }
+  },
+  {
+    "id": "train_1",
+    "split": "train",
+    "index": 1,
+    "seed": 2032,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='BUILDING' AND o_orderdate<DATE '1994-04-02' AND l_shipdate>DATE '1994-04-02'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1994-04-02' AND o_orderdate<DATE '1994-06-18'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1994-04-02' AND l_shipdate<DATE '1995-04-02'\nAND l_discount BETWEEN 0.08 AND 0.10 AND l_quantity<24",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1994-04-02' AND o_orderdate<DATE '1994-06-18' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('MAIL','REG AIR') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1994-04-02' AND l_receiptdate<DATE '1995-04-02' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1994-04-02' AND l_shipdate<DATE '1994-06-18'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#11' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#32' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#41' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('25','17','20','13','12','23','28') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('25','17','20','13','12','23','28'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "407ce9b93f331e5cf4533e987a10fc1bf65931704b4b5272e480d3f305c14ce1",
+      "4618fc0724f08290b772f66b46c027fdb6077f0d874d9e1ed4992de9a1ee9a8b",
+      "e5eaf394e0d06375eca3281250a7826105a58ac3a2504297149b304ccdffe735",
+      "91e3a1f495394fcf040b28f07c38944038612de1fa1c8d37198c16921e9d4115",
+      "0204f6552cb4175f29c6b3bb5b48cdd54f4d57cc1563ba9850565404d19051f8",
+      "9c93fdba684c62ae12423a5d3960c01c05696e52003ac27048d0c58b5d453a93",
+      "2cb39d9b5fea7f79355a15b79c1218ee6cf9d16c7662e0f79ebfb9750d8610f5",
+      "45c76938979ed61b8afd190e410391220698369cd86990f298e88a55d05796ec"
+    ],
+    "descriptors": [
+      0.21095890410958903,
+      0.8999999999999999,
+      0.48
+    ],
+    "parameters": {
+      "start": "1994-04-02",
+      "end": "1994-06-18",
+      "width_days": 77,
+      "discount": 0.09,
+      "quantity": 24,
+      "segment": "BUILDING",
+      "shipmodes": [
+        "MAIL",
+        "REG AIR"
+      ],
+      "brands": [
+        "Brand#11",
+        "Brand#32",
+        "Brand#41"
+      ],
+      "country_codes": [
+        "25",
+        "17",
+        "20",
+        "13",
+        "12",
+        "23",
+        "28"
+      ]
+    }
+  },
+  {
+    "id": "train_2",
+    "split": "train",
+    "index": 2,
+    "seed": 2063,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='FURNITURE' AND o_orderdate<DATE '1993-05-10' AND l_shipdate>DATE '1993-05-10'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1993-05-10' AND o_orderdate<DATE '1993-07-07'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1993-05-10' AND l_shipdate<DATE '1994-05-10'\nAND l_discount BETWEEN 0.08 AND 0.10 AND l_quantity<16",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1993-05-10' AND o_orderdate<DATE '1993-07-07' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('TRUCK','REG AIR') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1993-05-10' AND l_receiptdate<DATE '1994-05-10' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1993-05-10' AND l_shipdate<DATE '1993-07-07'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#34' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#55' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#35' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('12','34','10','30','24','31','27') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('12','34','10','30','24','31','27'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "b54d0887a4a2b56c953956f10f2b5072d9c9badf6355759192e991a6d571b218",
+      "ed50d74c552258f5dcd06bb2da94c83a1e5f33c24d11edefe9f3e872efeb5575",
+      "09394c6daa78595dfc367c56310e78235586473746376d03212d42a780e967e9",
+      "fe0bd2dc0420eea7523a5ca544e73fb53427f32f225e97dc6b9c40c1871e5c84",
+      "a9683c232630efd994328f0418dd12ea7090486c58186627dcbb9c00c69de956",
+      "25d45e822fd9710185db19a79c6f307180825737f7a816fcb6225f01fbac45e0",
+      "c80a9d0bd915e145f7a0721f336bde5f6cd5088ea6a12379be9f81ed6080c4c3",
+      "0dcbc3453e30ac7e5f1903364b088c3c4aa2b3ed36532ba4e7e260950548254e"
+    ],
+    "descriptors": [
+      0.1589041095890411,
+      0.8999999999999999,
+      0.32
+    ],
+    "parameters": {
+      "start": "1993-05-10",
+      "end": "1993-07-07",
+      "width_days": 58,
+      "discount": 0.09,
+      "quantity": 16,
+      "segment": "FURNITURE",
+      "shipmodes": [
+        "TRUCK",
+        "REG AIR"
+      ],
+      "brands": [
+        "Brand#34",
+        "Brand#55",
+        "Brand#35"
+      ],
+      "country_codes": [
+        "12",
+        "34",
+        "10",
+        "30",
+        "24",
+        "31",
+        "27"
+      ]
+    }
+  },
+  {
+    "id": "train_3",
+    "split": "train",
+    "index": 3,
+    "seed": 2094,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='BUILDING' AND o_orderdate<DATE '1995-08-12' AND l_shipdate>DATE '1995-08-12'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1995-08-12' AND o_orderdate<DATE '1995-09-15'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1995-08-12' AND l_shipdate<DATE '1996-08-11'\nAND l_discount BETWEEN 0.06 AND 0.08 AND l_quantity<16",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1995-08-12' AND o_orderdate<DATE '1995-09-15' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('RAIL','MAIL') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1995-08-12' AND l_receiptdate<DATE '1996-08-11' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1995-08-12' AND l_shipdate<DATE '1995-09-15'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#43' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#25' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#42' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('13','12','31','16','26','14','30') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('13','12','31','16','26','14','30'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "9b3f1f398dad68c2adf59d4d9bd8f5887f1072a0bc04bdfd2c559de5ab2c3f46",
+      "c6190681388efd3981f55d6c82e7e5e2356116f8df03ca57d1007bf3460c6d17",
+      "776b71198217b9dafd4568c4cfaa1656929357552cbec81cb25a619d8eccdd51",
+      "49d7eaf3e34b05c7990d8f101f9446c87691873933386af24d649456ef627a49",
+      "2660b732199a3ddd3a035c993cd7d611977f7ac4dce8b746573ed53c3c592b89",
+      "0d2a26d1f261b8602f105e0bf6f541108e551465ed57b4c54201ccd845b57aef",
+      "73fb0f9198290bb3087830db2e4845370b2f97748da7313496a29b89c4655b91",
+      "e3c56579a559d09e31db19a9aa9344a3e05d03910d37b56eeabf9dac2991a808"
+    ],
+    "descriptors": [
+      0.09315068493150686,
+      0.7000000000000001,
+      0.32
+    ],
+    "parameters": {
+      "start": "1995-08-12",
+      "end": "1995-09-15",
+      "width_days": 34,
+      "discount": 0.07,
+      "quantity": 16,
+      "segment": "BUILDING",
+      "shipmodes": [
+        "RAIL",
+        "MAIL"
+      ],
+      "brands": [
+        "Brand#43",
+        "Brand#25",
+        "Brand#42"
+      ],
+      "country_codes": [
+        "13",
+        "12",
+        "31",
+        "16",
+        "26",
+        "14",
+        "30"
+      ]
+    }
+  },
+  {
+    "id": "validation_0",
+    "split": "validation",
+    "index": 0,
+    "seed": 3001,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='BUILDING' AND o_orderdate<DATE '1994-02-01' AND l_shipdate>DATE '1994-02-01'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1994-02-01' AND o_orderdate<DATE '1994-05-25'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1994-02-01' AND l_shipdate<DATE '1995-02-01'\nAND l_discount BETWEEN 0.04 AND 0.06 AND l_quantity<28",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1994-02-01' AND o_orderdate<DATE '1994-05-25' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('REG AIR','MAIL') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1994-02-01' AND l_receiptdate<DATE '1995-02-01' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1994-02-01' AND l_shipdate<DATE '1994-05-25'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#51' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#34' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#23' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('16','18','34','19','22','17','27') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('16','18','34','19','22','17','27'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "eb24444e1eaced6b56ebac4b0918e12401825349d28e537f41332510c9c76044",
+      "57ed49ab139cd67a78709ea4c477dfea4682277203a783eb74b7bc049a4f130b",
+      "d72885534f1399bafc9f25d7d52fb030fcdd63363d92c72a2c7a2744ea8445b7",
+      "4b96066893e8072df7b5cf93408514dee881a0a0b2d579fdd7dd90e5ae801c52",
+      "f11d9645614375a098a63ab0bb3a3a83e3f2329d9bb55f0b1a2301c67ad6a178",
+      "05f03a6de88ae8ad998f66ad8a6cec845bd7b5f6de7d780a5391ccd67005037f",
+      "33894855e18cfb1f511a17d3123f8c5e97810af31dd2289062aca7c34189c6a0",
+      "03c42c1821c7e68f756519811a45a6126a7069ddf6d43c14112931820febe9f3"
+    ],
+    "descriptors": [
+      0.3095890410958904,
+      0.5,
+      0.56
+    ],
+    "parameters": {
+      "start": "1994-02-01",
+      "end": "1994-05-25",
+      "width_days": 113,
+      "discount": 0.05,
+      "quantity": 28,
+      "segment": "BUILDING",
+      "shipmodes": [
+        "REG AIR",
+        "MAIL"
+      ],
+      "brands": [
+        "Brand#51",
+        "Brand#34",
+        "Brand#23"
+      ],
+      "country_codes": [
+        "16",
+        "18",
+        "34",
+        "19",
+        "22",
+        "17",
+        "27"
+      ]
+    }
+  },
+  {
+    "id": "validation_1",
+    "split": "validation",
+    "index": 1,
+    "seed": 3032,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='HOUSEHOLD' AND o_orderdate<DATE '1994-12-04' AND l_shipdate>DATE '1994-12-04'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1994-12-04' AND o_orderdate<DATE '1995-02-26'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1994-12-04' AND l_shipdate<DATE '1995-12-04'\nAND l_discount BETWEEN 0.06 AND 0.08 AND l_quantity<17",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1994-12-04' AND o_orderdate<DATE '1995-02-26' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('AIR','SHIP') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1994-12-04' AND l_receiptdate<DATE '1995-12-04' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1994-12-04' AND l_shipdate<DATE '1995-02-26'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#11' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#53' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#14' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('13','32','25','29','34','12','21') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('13','32','25','29','34','12','21'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "8fb2e656b8910138e1f62c58fc1278536a77fe4f3dc2c5c927cad06cbda7938a",
+      "cecf684769f333fec8edc0fc9454f235419ad75048144ad5f2e650676b10fd17",
+      "7305853ab7503a38ef44030be852e1c5be5c6a0ebd7064068f8b2bf8721e60e9",
+      "336db24a00949e5db433d3d8fe85bab193ccef0f251123745f32d3393c1dd27e",
+      "cbd9b384be013da87dac8a19c1a0c1a42db7254dd79b271d54cd6f6b666511ce",
+      "b06f2a2dc2c026302e412ed70b30ddec71d13abdeb900f23654ea5b79dacdad2",
+      "dbc8f8676a8e93e2fe27b3b3d8fa3ed3c6f52a2f8810b74e8c2e55de0503c696",
+      "0a439314a17aaad2fe16c83a03bac4f009497f8ce388a200531e13caccc6fd21"
+    ],
+    "descriptors": [
+      0.23013698630136986,
+      0.7000000000000001,
+      0.34
+    ],
+    "parameters": {
+      "start": "1994-12-04",
+      "end": "1995-02-26",
+      "width_days": 84,
+      "discount": 0.07,
+      "quantity": 17,
+      "segment": "HOUSEHOLD",
+      "shipmodes": [
+        "AIR",
+        "SHIP"
+      ],
+      "brands": [
+        "Brand#11",
+        "Brand#53",
+        "Brand#14"
+      ],
+      "country_codes": [
+        "13",
+        "32",
+        "25",
+        "29",
+        "34",
+        "12",
+        "21"
+      ]
+    }
+  },
+  {
+    "id": "test_0",
+    "split": "test",
+    "index": 0,
+    "seed": 4001,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='HOUSEHOLD' AND o_orderdate<DATE '1996-02-22' AND l_shipdate>DATE '1996-02-22'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1996-02-22' AND o_orderdate<DATE '1996-03-29'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1996-02-22' AND l_shipdate<DATE '1997-02-21'\nAND l_discount BETWEEN 0.06 AND 0.08 AND l_quantity<23",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1996-02-22' AND o_orderdate<DATE '1996-03-29' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('TRUCK','FOB') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1996-02-22' AND l_receiptdate<DATE '1997-02-21' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1996-02-22' AND l_shipdate<DATE '1996-03-29'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#21' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#53' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#21' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('18','26','11','32','12','20','34') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('18','26','11','32','12','20','34'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "eb55c3bb2b62d994ec4833f7122883f263318a8fc2464ca45f49be1debf9e960",
+      "d0edcdf4afc9203c587b282642d42a98f3b94f208efc70654144488e92f90221",
+      "0e265e81181b10cfa5ffe536eb5145aae19c6aae9f7bf59c2c134c12fe9ad862",
+      "34963c0eeb2406495adef7c96fbeddb7d2700dd5f867fcb25441996b6a1b66b0",
+      "f70f6c6a443e4e6cab39a8a74038705371d7c4b83177c50ff145042e14bed216",
+      "fbcda23cb7abb3fed314e568eda69ead4ebda4866cd8cbe449e0963b242688e6",
+      "70129ab1c9bcced181414a5c2469beb2d010d9fd5f5d87d13ac3905ab1559d27",
+      "08d4206a093e04944bed568675ff1b8aac065f719613326986c5b3d657be6917"
+    ],
+    "descriptors": [
+      0.09863013698630137,
+      0.7000000000000001,
+      0.46
+    ],
+    "parameters": {
+      "start": "1996-02-22",
+      "end": "1996-03-29",
+      "width_days": 36,
+      "discount": 0.07,
+      "quantity": 23,
+      "segment": "HOUSEHOLD",
+      "shipmodes": [
+        "TRUCK",
+        "FOB"
+      ],
+      "brands": [
+        "Brand#21",
+        "Brand#53",
+        "Brand#21"
+      ],
+      "country_codes": [
+        "18",
+        "26",
+        "11",
+        "32",
+        "12",
+        "20",
+        "34"
+      ]
+    }
+  },
+  {
+    "id": "test_1",
+    "split": "test",
+    "index": 1,
+    "seed": 4032,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='HOUSEHOLD' AND o_orderdate<DATE '1994-01-03' AND l_shipdate>DATE '1994-01-03'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1994-01-03' AND o_orderdate<DATE '1994-02-13'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1994-01-03' AND l_shipdate<DATE '1995-01-03'\nAND l_discount BETWEEN 0.06 AND 0.08 AND l_quantity<29",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1994-01-03' AND o_orderdate<DATE '1994-02-13' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('SHIP','FOB') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1994-01-03' AND l_receiptdate<DATE '1995-01-03' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1994-01-03' AND l_shipdate<DATE '1994-02-13'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#32' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#51' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#55' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('32','21','19','12','22','30','25') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('32','21','19','12','22','30','25'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "c8f1b2fa885b345fbbd0ba84a14b2cebf4579a2db8e413ad04a83cc09e28d6af",
+      "d37eee2f9a08df78c2cc0aa7d5edfcf94336ce585c3aaac0c7c3bdd9bab05ff6",
+      "5a2bea574c7e701ec134cc09abb0aece78ff789e73191523492245120ae6d63c",
+      "bf1312b17f7e70c76ad7db6d6e178476dc60a496bc8f5e840f9c6dd837937aff",
+      "d6a969daf90e1fc7374a4c7df1f2dcf003e92df1541d20aac0a83bca559362d1",
+      "5ba440c83b4d069328ae3f0315cd73fd342ab09f4859cea0d946de926b037f39",
+      "9b06ae55b9379835ba14676d1166b416859563971c1d2b55bf97420cb86a147b",
+      "8cef11bbf83a394a3479117e2234b7ad1a1d939258e41e32dfda6aa9dc493cb1"
+    ],
+    "descriptors": [
+      0.11232876712328767,
+      0.7000000000000001,
+      0.58
+    ],
+    "parameters": {
+      "start": "1994-01-03",
+      "end": "1994-02-13",
+      "width_days": 41,
+      "discount": 0.07,
+      "quantity": 29,
+      "segment": "HOUSEHOLD",
+      "shipmodes": [
+        "SHIP",
+        "FOB"
+      ],
+      "brands": [
+        "Brand#32",
+        "Brand#51",
+        "Brand#55"
+      ],
+      "country_codes": [
+        "32",
+        "21",
+        "19",
+        "12",
+        "22",
+        "30",
+        "25"
+      ]
+    }
+  },
+  {
+    "id": "test_2",
+    "split": "test",
+    "index": 2,
+    "seed": 4063,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='BUILDING' AND o_orderdate<DATE '1994-02-20' AND l_shipdate>DATE '1994-02-20'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1994-02-20' AND o_orderdate<DATE '1994-06-08'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1994-02-20' AND l_shipdate<DATE '1995-02-20'\nAND l_discount BETWEEN 0.04 AND 0.06 AND l_quantity<19",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1994-02-20' AND o_orderdate<DATE '1994-06-08' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('REG AIR','FOB') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1994-02-20' AND l_receiptdate<DATE '1995-02-20' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1994-02-20' AND l_shipdate<DATE '1994-06-08'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#53' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#32' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#44' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('26','10','31','21','17','13','20') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('26','10','31','21','17','13','20'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "75bd9d82b484bea38ebe70869fdf3df269a4cb780cc987d8de05e0f827dd5c2c",
+      "8b1778d4cb9174c96f02a41f3dbf2f020296cfe5833a74d4b2ff0a871de34848",
+      "258dca68d84de4a79f8092938f40ea5401f2f2eea7570f76f29a454df5d364ee",
+      "09309679c4b7b5b220abd4b370b0bd2bc19911fa77926059193d489bb2fa0fb0",
+      "8973d87bd38709f7806f163c21849cb4282c673a59e2d06b3fa660dfebcd2e42",
+      "53ba39b66e840bd23d656815538891160ece089d48be3aa109d7f6db00fac605",
+      "c51abebb263647493a205acb8e50a9b78657c6953faabd946bad44a321a3cbcf",
+      "f693e08365ce2467a63dcc3d10154e0892335eb8ce9e02251f9e7869d54e0d9f"
+    ],
+    "descriptors": [
+      0.2958904109589041,
+      0.5,
+      0.38
+    ],
+    "parameters": {
+      "start": "1994-02-20",
+      "end": "1994-06-08",
+      "width_days": 108,
+      "discount": 0.05,
+      "quantity": 19,
+      "segment": "BUILDING",
+      "shipmodes": [
+        "REG AIR",
+        "FOB"
+      ],
+      "brands": [
+        "Brand#53",
+        "Brand#32",
+        "Brand#44"
+      ],
+      "country_codes": [
+        "26",
+        "10",
+        "31",
+        "21",
+        "17",
+        "13",
+        "20"
+      ]
+    }
+  },
+  {
+    "id": "test_3",
+    "split": "test",
+    "index": 3,
+    "seed": 4094,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='BUILDING' AND o_orderdate<DATE '1993-07-04' AND l_shipdate>DATE '1993-07-04'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1993-07-04' AND o_orderdate<DATE '1993-10-10'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1993-07-04' AND l_shipdate<DATE '1994-07-04'\nAND l_discount BETWEEN 0.02 AND 0.04 AND l_quantity<22",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1993-07-04' AND o_orderdate<DATE '1993-10-10' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('AIR','TRUCK') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1993-07-04' AND l_receiptdate<DATE '1994-07-04' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1993-07-04' AND l_shipdate<DATE '1993-10-10'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#34' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#52' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#15' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('28','34','32','23','27','10','24') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('28','34','32','23','27','10','24'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "2a31eea54c88f097dc11eb1f33265470abac56fd0eae8d2ba5f9512dba26ec74",
+      "91fbf37b77ee43195ebf21f179a2b585e43de6697584dce5fa9e598524e08f6c",
+      "a3026011ce0b67af47a1c915fcaac20f3c987ddc90d1b55b3923f4b07b326242",
+      "9b30a799991498120c2c43569ed4e4ae4b8131e67fc72916a897a6ba88c003e9",
+      "dbb49ea275f1e9c99fb4c8de85033b2fb62b117aed3708111a1864c84251c7dd",
+      "6f2eaefd7ea828ced704c678d707d2b6b4f0a6e8c9cb323f1df01ad43b247c40",
+      "8290f01cb232e50ae6cc42a6c0063a1ac39a7b7d74ea4abb5641dcb588d040fb",
+      "06315bd962f6a8d896535c29226c6d4dbb66c9b79543c40ac33aa7460d14c4f3"
+    ],
+    "descriptors": [
+      0.2684931506849315,
+      0.3,
+      0.44
+    ],
+    "parameters": {
+      "start": "1993-07-04",
+      "end": "1993-10-10",
+      "width_days": 98,
+      "discount": 0.03,
+      "quantity": 22,
+      "segment": "BUILDING",
+      "shipmodes": [
+        "AIR",
+        "TRUCK"
+      ],
+      "brands": [
+        "Brand#34",
+        "Brand#52",
+        "Brand#15"
+      ],
+      "country_codes": [
+        "28",
+        "34",
+        "32",
+        "23",
+        "27",
+        "10",
+        "24"
+      ]
+    }
+  },
+  {
+    "id": "ood_0",
+    "split": "ood",
+    "index": 0,
+    "seed": 5001,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='HOUSEHOLD' AND o_orderdate<DATE '1993-05-27' AND l_shipdate>DATE '1993-05-27'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1993-05-27' AND o_orderdate<DATE '1994-01-05'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1993-05-27' AND l_shipdate<DATE '1994-05-27'\nAND l_discount BETWEEN 0.06 AND 0.08 AND l_quantity<27",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1993-05-27' AND o_orderdate<DATE '1994-01-05' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('AIR','RAIL') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1993-05-27' AND l_receiptdate<DATE '1994-05-27' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1993-05-27' AND l_shipdate<DATE '1994-01-05'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#44' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#43' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#44' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('15','33','16','10','17','30','12') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('15','33','16','10','17','30','12'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "ff660484d9889c58c3ffb889683b9222a30d30ee729c0e82bf790afea71b77bc",
+      "cab290991d418b6a0a7b6e0972ffb3bf49f448a03c21c4d00080925f6f7de872",
+      "0bc5d783f25ebf2a89eb792b854fc761e9a8f21dc60c9d17a8f68c111ee744b5",
+      "a383877ee51cdff05a10c0e85195b5e510c855feb2d11ef68b540c85b9ae472a",
+      "d750ca20e3a5827f342e1d243ba81379a635bdba40a2cd48bd58c8156dad55e0",
+      "d929e021066f5c01d5b0582449a330b8aeeee766171807dd875c49511187cc58",
+      "e168eb6f2e239f6f2724e37afb9a22aa13c1ed8cf9fc63b6ca3aa6e928b2a991",
+      "aea74c2b96d9f6a288113177918c8528758695f2862a5ab56a15b1f1c22d549a"
+    ],
+    "descriptors": [
+      0.6109589041095891,
+      0.7000000000000001,
+      0.54
+    ],
+    "parameters": {
+      "start": "1993-05-27",
+      "end": "1994-01-05",
+      "width_days": 223,
+      "discount": 0.07,
+      "quantity": 27,
+      "segment": "HOUSEHOLD",
+      "shipmodes": [
+        "AIR",
+        "RAIL"
+      ],
+      "brands": [
+        "Brand#44",
+        "Brand#43",
+        "Brand#44"
+      ],
+      "country_codes": [
+        "15",
+        "33",
+        "16",
+        "10",
+        "17",
+        "30",
+        "12"
+      ]
+    }
+  },
+  {
+    "id": "ood_1",
+    "split": "ood",
+    "index": 1,
+    "seed": 5032,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='FURNITURE' AND o_orderdate<DATE '1996-02-03' AND l_shipdate>DATE '1996-02-03'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1996-02-03' AND o_orderdate<DATE '1996-12-07'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1996-02-03' AND l_shipdate<DATE '1997-02-02'\nAND l_discount BETWEEN 0.02 AND 0.04 AND l_quantity<22",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1996-02-03' AND o_orderdate<DATE '1996-12-07' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('MAIL','TRUCK') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1996-02-03' AND l_receiptdate<DATE '1997-02-02' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1996-02-03' AND l_shipdate<DATE '1996-12-07'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#42' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#43' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#22' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('33','34','11','15','22','20','28') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('33','34','11','15','22','20','28'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "5147189e5c949b372c682ad6305f148d55c9fcb1095f23df499ca0e3c794d48d",
+      "c19937ba2157bff3b0df1db4836d4a4ca56abec26a1e4bf03fba263cfd1e5148",
+      "f77711e7fa697cd8f3f27f9c90616adace0c6fabf29103f2f96109b14cb7c3af",
+      "206d9687d79061569be3f20561bf21b7e9d0aea9a2d67767ae23d3fcbc3d6e02",
+      "69ffb793130e3f64b69c0078795dfb223e88e7c705e7b9f8659b973747d495b0",
+      "f26689a776d20c0c8181cc22b5e6ae7365b94a9afd0d02bb1cfc09e5f9285711",
+      "7f9e145f0a38f9da1d98ac0530b44ebc12bd6714575db55f0cec4e29ddb15315",
+      "f98d099c243b180d3a3f9d2ecf95aa52dfbf9ba3515cd0274b8292ec42bb3f0e"
+    ],
+    "descriptors": [
+      0.8438356164383561,
+      0.3,
+      0.44
+    ],
+    "parameters": {
+      "start": "1996-02-03",
+      "end": "1996-12-07",
+      "width_days": 308,
+      "discount": 0.03,
+      "quantity": 22,
+      "segment": "FURNITURE",
+      "shipmodes": [
+        "MAIL",
+        "TRUCK"
+      ],
+      "brands": [
+        "Brand#42",
+        "Brand#43",
+        "Brand#22"
+      ],
+      "country_codes": [
+        "33",
+        "34",
+        "11",
+        "15",
+        "22",
+        "20",
+        "28"
+      ]
+    }
+  },
+  {
+    "id": "ood_2",
+    "split": "ood",
+    "index": 2,
+    "seed": 5063,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='BUILDING' AND o_orderdate<DATE '1995-12-31' AND l_shipdate>DATE '1995-12-31'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1995-12-31' AND o_orderdate<DATE '1996-12-24'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1995-12-31' AND l_shipdate<DATE '1996-12-30'\nAND l_discount BETWEEN 0.02 AND 0.04 AND l_quantity<16",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1995-12-31' AND o_orderdate<DATE '1996-12-24' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('FOB','SHIP') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1995-12-31' AND l_receiptdate<DATE '1996-12-30' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1995-12-31' AND l_shipdate<DATE '1996-12-24'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#44' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#42' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#23' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('16','10','31','33','22','34','29') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('16','10','31','33','22','34','29'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "5a566160669404b427a6f117ed5ccc6b9cec77ff46f59c230b4a334bc6fda2b5",
+      "389663a5dbce96b23883a2488092c5d3a79161996fc770aa788818ea2293e313",
+      "7bbdf417bf967886ed1b9ba88afa22690f2cc0f87de06ffdcf93d6c101f4abd9",
+      "ee1897c28a4832de93b8f756a18970cc86ba4c98fdd90177ca6ae15b5e87ceef",
+      "bf28f68898b1a2df15ff2ee299ba43bf150c16b1d16fa7a9a79536718e45cdb7",
+      "4199bf5acbddd0f49ed76e09e12cc7c92e2ad14d88397ca9e86e8235b80cdd2f",
+      "2633be3467bd4c46cf543e24ea86a9836dbf90c12409cbc99d1da10312176177",
+      "1e9f483c6b250aae1242ab12a98c62098fde1b013d4b08385d50dd31a737edc1"
+    ],
+    "descriptors": [
+      0.9835616438356164,
+      0.3,
+      0.32
+    ],
+    "parameters": {
+      "start": "1995-12-31",
+      "end": "1996-12-24",
+      "width_days": 359,
+      "discount": 0.03,
+      "quantity": 16,
+      "segment": "BUILDING",
+      "shipmodes": [
+        "FOB",
+        "SHIP"
+      ],
+      "brands": [
+        "Brand#44",
+        "Brand#42",
+        "Brand#23"
+      ],
+      "country_codes": [
+        "16",
+        "10",
+        "31",
+        "33",
+        "22",
+        "34",
+        "29"
+      ]
+    }
+  },
+  {
+    "id": "ood_3",
+    "split": "ood",
+    "index": 3,
+    "seed": 5094,
+    "queries": [
+      "SELECT l_orderkey, sum(l_extendedprice*(1-l_discount)) AS revenue, o_orderdate, o_shippriority\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey\nWHERE c_mktsegment='AUTOMOBILE' AND o_orderdate<DATE '1995-12-16' AND l_shipdate>DATE '1995-12-16'\nGROUP BY l_orderkey,o_orderdate,o_shippriority ORDER BY revenue DESC,o_orderdate LIMIT 10",
+      "SELECT o_orderpriority,count(*) AS order_count FROM orders\nWHERE o_orderdate>=DATE '1995-12-16' AND o_orderdate<DATE '1996-11-02'\nAND EXISTS(SELECT 1 FROM lineitem WHERE l_orderkey=o_orderkey AND l_commitdate<l_receiptdate)\nGROUP BY o_orderpriority ORDER BY o_orderpriority",
+      "SELECT sum(l_extendedprice*l_discount) AS revenue FROM lineitem\nWHERE l_shipdate>=DATE '1995-12-16' AND l_shipdate<DATE '1996-12-15'\nAND l_discount BETWEEN 0.04 AND 0.06 AND l_quantity<17",
+      "SELECT c_custkey,c_name,sum(l_extendedprice*(1-l_discount)) AS revenue,c_acctbal,n_name,c_address,c_phone,c_comment\nFROM customer JOIN orders ON c_custkey=o_custkey JOIN lineitem ON l_orderkey=o_orderkey JOIN nation ON c_nationkey=n_nationkey\nWHERE o_orderdate>=DATE '1995-12-16' AND o_orderdate<DATE '1996-11-02' AND l_returnflag='R'\nGROUP BY c_custkey,c_name,c_acctbal,c_phone,n_name,c_address,c_comment ORDER BY revenue DESC LIMIT 20",
+      "SELECT l_shipmode,sum(CASE WHEN o_orderpriority IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS high_line_count,\nsum(CASE WHEN o_orderpriority NOT IN ('1-URGENT','2-HIGH') THEN 1 ELSE 0 END) AS low_line_count\nFROM orders JOIN lineitem ON o_orderkey=l_orderkey\nWHERE l_shipmode IN ('TRUCK','RAIL') AND l_commitdate<l_receiptdate AND l_shipdate<l_commitdate\nAND l_receiptdate>=DATE '1995-12-16' AND l_receiptdate<DATE '1996-12-15' GROUP BY l_shipmode ORDER BY l_shipmode",
+      "SELECT 100.0*sum(CASE WHEN p_type LIKE 'PROMO%' THEN l_extendedprice*(1-l_discount) ELSE 0 END)/nullif(sum(l_extendedprice*(1-l_discount)),0) AS promo_revenue\nFROM lineitem JOIN part ON l_partkey=p_partkey WHERE l_shipdate>=DATE '1995-12-16' AND l_shipdate<DATE '1996-11-02'",
+      "SELECT sum(l_extendedprice*(1-l_discount)) AS revenue FROM lineitem JOIN part ON p_partkey=l_partkey\nWHERE l_shipmode IN ('AIR','REG AIR') AND l_shipinstruct='DELIVER IN PERSON' AND (\n(p_brand='Brand#24' AND p_container IN ('SM CASE','SM BOX','SM PACK','SM PKG') AND l_quantity BETWEEN 1 AND 11 AND p_size BETWEEN 1 AND 5) OR\n(p_brand='Brand#35' AND p_container IN ('MED BAG','MED BOX','MED PKG','MED PACK') AND l_quantity BETWEEN 10 AND 20 AND p_size BETWEEN 1 AND 10) OR\n(p_brand='Brand#12' AND p_container IN ('LG CASE','LG BOX','LG PACK','LG PKG') AND l_quantity BETWEEN 20 AND 30 AND p_size BETWEEN 1 AND 15))",
+      "SELECT cntrycode,count(*) AS numcust,sum(c_acctbal) AS totacctbal FROM (\nSELECT substring(c_phone FROM 1 FOR 2) AS cntrycode,c_acctbal FROM customer\nWHERE substring(c_phone FROM 1 FOR 2) IN ('15','16','24','19','21','31','26') AND c_acctbal>(SELECT avg(c_acctbal) FROM customer WHERE c_acctbal>0 AND substring(c_phone FROM 1 FOR 2) IN ('15','16','24','19','21','31','26'))\nAND NOT EXISTS(SELECT 1 FROM orders WHERE o_custkey=c_custkey)) AS custsale GROUP BY cntrycode ORDER BY cntrycode"
+    ],
+    "query_sha256": [
+      "752b09aefcfe735ad742323155257afd083011dad836cdb306022b6878c0faca",
+      "eeb7754656115dfb23e99d0a5f23c4c9376943163c064b9a3b92e5ca690f848a",
+      "3283eef59829313d38c76f268432f0e22c9ab468a90da26d3692ea43c994e144",
+      "1dbb920037058b3548080b24c11fe3f6e2d69906b786b6d8f8444225f299dbeb",
+      "f347b18b945440512ef27aa57f4e9914504e4949032a176bc26b4cda9497bbae",
+      "a3db5dd82187b2d6f491a24685be08245b5c4ac0a086f8481b6cc005c37c95e7",
+      "936027ae459e3194401c838f8b8f2be172e4dab47ae5caaf0663452ea069dc2a",
+      "319274579a7a2e2cf04873da9c0ec06956263c3076aa401fae2015c9355e84c1"
+    ],
+    "descriptors": [
+      0.8821917808219178,
+      0.5,
+      0.34
+    ],
+    "parameters": {
+      "start": "1995-12-16",
+      "end": "1996-11-02",
+      "width_days": 322,
+      "discount": 0.05,
+      "quantity": 17,
+      "segment": "AUTOMOBILE",
+      "shipmodes": [
+        "TRUCK",
+        "RAIL"
+      ],
+      "brands": [
+        "Brand#24",
+        "Brand#35",
+        "Brand#12"
+      ],
+      "country_codes": [
+        "15",
+        "16",
+        "24",
+        "19",
+        "21",
+        "31",
+        "26"
+      ]
+    }
+  }
+]

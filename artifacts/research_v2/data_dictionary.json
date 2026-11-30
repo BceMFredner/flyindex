@@ -1,0 +1,15 @@
+{
+  "optimizer_measurements.csv": "One measured EXPLAIN Total Cost per (scale, parameter bank, feasible configuration, query); no wall-time units.",
+  "workload_contexts.csv": "Independent frequency mixtures within parameter banks; each context has 8 frequencies, input descriptors are in banks.json.",
+  "evaluation.csv": "One held-out decision per method/seed/context; expected objective and regret use the fixed shared catalog.",
+  "physical_queries.csv": "Actual EXPLAIN ANALYZE Execution Time, Planning Time and client wall time; warm cache, randomized configuration/query order.",
+  "physical_workloads.csv": "Frequency-weighted sums of per-query median times; reused measurements, not independent replay experiments.",
+  "dynamic_windows.csv": "Real chronological windows, including live brain encoding, planning, DDL and query wall time. Two traces at each fixed scale.",
+  "dynamic_queries.csv": "Every measured SQL execution inside chronological windows.",
+  "solver_benchmark.csv": "Paired dense/event runs on train inputs; speed and numerical agreement.",
+  "activity-*.csv": "Spikes, active neurons and measured encoder time for every feature-generation context.",
+  "paired_comparisons.csv": "Paired crossed bootstrap; learning seeds and SQL parameter banks resampled, scales fixed strata.",
+  "training.json": "Validation checkpoint history and training duration for each of 20 final models.",
+  "banks.json": "All exact SQL, constants, hashes and bank-generation seeds.",
+  "protocol.json": "Protocol frozen before test metrics; local record, not external preregistration."
+}

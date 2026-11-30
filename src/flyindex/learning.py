@@ -76,9 +76,11 @@ class ValidationCallback(BaseCallback):
             print(f'  steps={self.num_timesteps:,}, validation reward={value:.4f}, best={self.best:.4f}',flush=True)
         return True
 
-def train_agent(config, variant, seed, features, reward_splits):
+def train_agent(config, variant, seed, features, reward_splits, *, output_dir=None):
     torch.set_num_threads(2)
-    path=ROOT/'artifacts/models'/f'{variant}-{seed}'
+    folder=output_dir if output_dir is not None else ROOT/'artifacts/models'
+    folder.mkdir(parents=True,exist_ok=True)
+    path=folder/f'{variant}-{seed}'
     stats_path=path.with_suffix('.json')
     fingerprint=hashlib.sha256(features['train'].tobytes()+features['validation'].tobytes()+reward_splits['train'].tobytes()+reward_splits['validation'].tobytes()).hexdigest()
     if path.with_suffix('.zip').exists() and stats_path.exists():

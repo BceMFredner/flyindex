@@ -1,0 +1,44 @@
+{
+  "test": {
+    "flywire_reward": 0.3478428051806986,
+    "flywire_hybrid8_reward": 0.3606015913886949,
+    "flywire_regret": 0.013974167080596058,
+    "flywire_hybrid8_regret": 0.001215380872599774,
+    "flywire_hybrid8_cost_ratio": 0.5949525275729173,
+    "mlp_hybrid8_reward": 0.36168544886168086
+  },
+  "ood": {
+    "flywire_reward": 0.31609508408710096,
+    "flywire_hybrid8_reward": 0.35159208519198726,
+    "flywire_regret": 0.04070382957870602,
+    "flywire_hybrid8_regret": 0.005206828526479487,
+    "flywire_hybrid8_cost_ratio": 0.5596108557482931,
+    "mlp_hybrid8_reward": 0.3467564470787693
+  },
+  "solver_median_speedup": 9.215800115807031,
+  "solver_max_abs_difference": 0.0,
+  "final_models": 20,
+  "measured_optimizer_rows": 51520,
+  "live_dynamic_query_executions": 1728,
+  "live_trace_count": 24,
+  "dynamic_mean_seconds": {
+    "0.1": {
+      "dqn_mlp_hybrid8": 6.014731650240719,
+      "flywire": 6.994493949692696,
+      "flywire_hybrid8": 6.689751599449664,
+      "flywire_hybrid8_sticky": 7.168375949375331,
+      "greedy": 6.314115000423044,
+      "no_secondary": 4.782463901210576
+    },
+    "0.3": {
+      "dqn_mlp_hybrid8": 22.625520850531757,
+      "flywire": 24.864147500135005,
+      "flywire_hybrid8": 22.844513750635087,
+      "flywire_hybrid8_sticky": 23.743748149834573,
+      "greedy": 27.24368174932897,
+      "no_secondary": 17.12943949876353
+    }
+  },
+  "manuscript_characters": 33846,
+  "manuscript_reference_count": 20
+}

@@ -1,0 +1,78 @@
+{
+  "variant": "shuffled",
+  "seed": 71,
+  "seconds": 19.231610699556768,
+  "episodes": 50000,
+  "best_validation_reward": 0.349077969789505,
+  "history": [
+    {
+      "steps": 8333,
+      "validation_reward": 0.1623840481042862,
+      "exploration_rate": 0.8235576470588235
+    },
+    {
+      "steps": 16666,
+      "validation_reward": 0.340386301279068,
+      "exploration_rate": 0.6470941176470588
+    },
+    {
+      "steps": 24999,
+      "validation_reward": 0.349077969789505,
+      "exploration_rate": 0.47063058823529413
+    },
+    {
+      "steps": 33332,
+      "validation_reward": 0.3302784264087677,
+      "exploration_rate": 0.29416705882352945
+    },
+    {
+      "steps": 41665,
+      "validation_reward": 0.332274466753006,
+      "exploration_rate": 0.11770352941176465
+    },
+    {
+      "steps": 49998,
+      "validation_reward": 0.3337412476539612,
+      "exploration_rate": 0.1
+    }
+  ],
+  "config_fingerprint": "ec5e87f451d1152c",
+  "training_fingerprint": "71bb3dbfc68e9bb78bea49a03259c99e4a9dc42809afcb30a3964fbd846de138",
+  "architecture": [],
+  "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+  "observation_features": 32,
+  "study_config_fingerprint": "f00c8d82d09b9d66",
+  "study_config": {
+    "version": 1,
+    "scales": [
+      0.1,
+      0.3
+    ],
+    "seeds": [
+      11,
+      23,
+      47,
+      71,
+      101
+    ],
+    "steps": 50000,
+    "max_indexes": 3,
+    "budget_mb_at_sf01": 48.0,
+    "train_banks": 4,
+    "validation_banks": 2,
+    "test_banks": 4,
+    "ood_banks": 4,
+    "train_per_bank": 32,
+    "validation_per_bank": 16,
+    "test_per_bank": 16,
+    "ood_per_bank": 16,
+    "physical_per_split_scale": 4,
+    "physical_repeats": 3,
+    "hybrid_k": 8,
+    "storage_penalty": 0.02,
+    "write_penalty": 0.25,
+    "trace_windows": 6,
+    "trace_queries_per_window": 12
+  },
+  "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+}

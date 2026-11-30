@@ -1,0 +1,81 @@
+{
+  "variant": "dqn_mlp",
+  "seed": 47,
+  "seconds": 29.831812200136483,
+  "episodes": 50000,
+  "best_validation_reward": 0.3553841710090637,
+  "history": [
+    {
+      "steps": 8333,
+      "validation_reward": 0.34904927015304565,
+      "exploration_rate": 0.8235576470588235
+    },
+    {
+      "steps": 16666,
+      "validation_reward": 0.35401859879493713,
+      "exploration_rate": 0.6470941176470588
+    },
+    {
+      "steps": 24999,
+      "validation_reward": 0.3525676429271698,
+      "exploration_rate": 0.47063058823529413
+    },
+    {
+      "steps": 33332,
+      "validation_reward": 0.3553841710090637,
+      "exploration_rate": 0.29416705882352945
+    },
+    {
+      "steps": 41665,
+      "validation_reward": 0.3549771308898926,
+      "exploration_rate": 0.11770352941176465
+    },
+    {
+      "steps": 49998,
+      "validation_reward": 0.35446852445602417,
+      "exploration_rate": 0.1
+    }
+  ],
+  "config_fingerprint": "ec5e87f451d1152c",
+  "training_fingerprint": "5cd0a51cecdfbef08c73d99967857fe88a22a94db7d6af4a4a755fd234c1a192",
+  "architecture": [
+    64,
+    64
+  ],
+  "algorithm": "Stable-Baselines3 DQN, gamma=0 (contextual bandit)",
+  "observation_features": 13,
+  "study_config_fingerprint": "f00c8d82d09b9d66",
+  "study_config": {
+    "version": 1,
+    "scales": [
+      0.1,
+      0.3
+    ],
+    "seeds": [
+      11,
+      23,
+      47,
+      71,
+      101
+    ],
+    "steps": 50000,
+    "max_indexes": 3,
+    "budget_mb_at_sf01": 48.0,
+    "train_banks": 4,
+    "validation_banks": 2,
+    "test_banks": 4,
+    "ood_banks": 4,
+    "train_per_bank": 32,
+    "validation_per_bank": 16,
+    "test_per_bank": 16,
+    "ood_per_bank": 16,
+    "physical_per_split_scale": 4,
+    "physical_repeats": 3,
+    "hybrid_k": 8,
+    "storage_penalty": 0.02,
+    "write_penalty": 0.25,
+    "trace_windows": 6,
+    "trace_queries_per_window": 12
+  },
+  "legacy_config_fingerprint_note": "config_fingerprint identifies the shared RL hyperparameter container; study_config identifies the actual TPC-H experiment"
+}

@@ -1,0 +1,247 @@
+{
+  "created_at": "2026-11-29T19:06:34.336880+05:00",
+  "config": {
+    "version": 1,
+    "scales": [
+      0.1,
+      0.3
+    ],
+    "seeds": [
+      11,
+      23,
+      47,
+      71,
+      101
+    ],
+    "steps": 50000,
+    "max_indexes": 3,
+    "budget_mb_at_sf01": 48.0,
+    "train_banks": 4,
+    "validation_banks": 2,
+    "test_banks": 4,
+    "ood_banks": 4,
+    "train_per_bank": 32,
+    "validation_per_bank": 16,
+    "test_per_bank": 16,
+    "ood_per_bank": 16,
+    "physical_per_split_scale": 4,
+    "physical_repeats": 3,
+    "hybrid_k": 8,
+    "storage_penalty": 0.02,
+    "write_penalty": 0.25,
+    "trace_windows": 6,
+    "trace_queries_per_window": 12
+  },
+  "config_fingerprint": "f00c8d82d09b9d66",
+  "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "cpu_count": 16,
+  "ram_bytes": 34278830080,
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "2.3.3",
+    "pyarrow": "23.0.1",
+    "duckdb": "1.4.2",
+    "torch": "2.9.1+cpu",
+    "stable-baselines3": "2.9.2",
+    "psycopg": "3.3.9",
+    "Markdown": "3.10",
+    "python-docx": "1.2.0"
+  },
+  "git_base_commit": "deaad9e6122da2ed6a0b932e2df16416965d3b52",
+  "source_code_sha256": {
+    "src/flyindex/__init__.py": "5b33ca72ac8c42d29f2e6bbf9bd600906f248d9d2b1802251a3032bb20ef9f0b",
+    "src/flyindex/__main__.py": "cf7390a2508a0fcad4777a4a629fc5212ab655cb45845975995f835676a834e3",
+    "src/flyindex/baselines.py": "aa7546031008154b843e384fe42815cbadc1c2384726472408d33c5d1437343a",
+    "src/flyindex/brain.py": "65b8bf272e785b253fac8690e7e9da234e3fc1b85aca86643cae1556d68b70a2",
+    "src/flyindex/cli.py": "4787c26745b952d75776e121e2b36963cabbe8e567215c5422a6c150e7de79b5",
+    "src/flyindex/config.py": "d25ca447d0a3e4f91c2bfdabba6efd83b83635f483008fbaeaebbdbbac2eebcb",
+    "src/flyindex/database.py": "0f8fc332caca9b519447a14840441d50a25f07e907102e19246b4f6d38b0d395",
+    "src/flyindex/deployment.py": "c4a70705739e65763a32b2bb23f99ad84a1aea34708bc2bdebab9b101512a6c6",
+    "src/flyindex/evaluation.py": "e9e10af03a9dacd4ef229b1ae7ce9dd9fdb4cda6947f08b22feb3ca28dd89f2f",
+    "src/flyindex/experiment.py": "5edbc36b6fd4e69ec8fbf5ccf07be5c00107c14f5332ddf73448a239300fbc0c",
+    "src/flyindex/learning.py": "c314785865d8d1ee39a4ec1a6b9607962153af5e5078665e6a768c944ed9a691",
+    "src/flyindex/report.py": "6dc2f78080fcc7c757a20c7eeabff20769292528de039f2cb10f32da2ca09537",
+    "src/flyindex/research.py": "0e003d0991f2cb669ac642fbaf4d7a396ccfd45980fac5a268564c2a2d682fb8",
+    "src/flyindex/research_baselines.py": "cbc0ca9a96d4596242cd07fe898d4cde2b209c43026324473ebc6428cfe6cf17",
+    "src/flyindex/research_database.py": "ad6565f6db9ac1ebd10b05237a20e5d63d40b96ab39d233b5950d3e3d6e535e2",
+    "src/flyindex/research_evaluation.py": "091e7060b75e84ea666e075e7773b43a6f2f2249b063b2d5d52954a7af448c07",
+    "src/flyindex/research_learning.py": "ebab444cbdf1da7527b177e00a9124958e3de75ad03468a9c22958dc498cd510",
+    "src/flyindex/research_manuscript.py": "e7d6df10f5390d6a765ca0cac8f2353a0c986e93e0428f1d2055e4fb05d9ac0f",
+    "src/flyindex/research_measurement.py": "757d5afbd708a8de3b1b3331333ebdc736b15c8964e8915856712e8aaf4dc232",
+    "src/flyindex/research_reporting.py": "6b350424cb360cfd0baf00581ce86c496c6d2a56660aecdc090ff187130f3566",
+    "src/flyindex/research_workload.py": "cacda6a10669932c140ef7f2d4f29813f5d9148c5d82a98d951e22b9cba44c1b",
+    "src/flyindex/workload.py": "3ae19cf646d503f578d96a0ee82388dbf8fe592ba1886742aa9a2117af3a2be9",
+    "tests/test_research_v2.py": "7f89e20becfdaf020b00b9aee79e4b047d19336a8d0fe35ef7e504af57729ab9",
+    "tests/test_science_and_environment.py": "21e90e2f81853d73fd3308fbd553377bb874073eeb4b362f545aa274974033c3"
+  },
+  "connectome": {
+    "repository": "philshiu/Drosophila_brain_model",
+    "commit": "91bdd1e7dcf193f3e7ca5a8933497fcef63b7960",
+    "files": [
+      {
+        "file": "Completeness_783.csv",
+        "sha256": "bbb847a4cc2caaa7a16349722d220c087317b946d148d4d592d94d250617a311",
+        "bytes": 3327347
+      },
+      {
+        "file": "Connectivity_783.parquet",
+        "sha256": "efeb23fb99098e9c390f6869969b2a121a2ee92c833cfc45ecb2c1d8e1af0347",
+        "bytes": 100804642
+      },
+      {
+        "file": "model.py",
+        "sha256": "fc45837d7122c6ce2a7f3f2f23c515992e4b232aadb919efabb72337fac88e4e",
+        "bytes": 11900
+      },
+      {
+        "file": "Readme.md",
+        "sha256": "0654ac53f9af85000b50f6a5d2297aade8602c507a44e811f8aff602629c2625",
+        "bytes": 3617
+      },
+      {
+        "file": "LICENSE",
+        "sha256": "3621f6d6476189190e2960fa43f11b275ba4eca848fdac50a1ba2925de6223e8",
+        "bytes": 1085
+      }
+    ]
+  },
+  "hyrise": {
+    "repository": "hyrise/index_selection_evaluation",
+    "commit": "61f08074d1505ee14bfccee772ff1a539d7910b4",
+    "url": "https://codeload.github.com/hyrise/index_selection_evaluation/zip/61f08074d1505ee14bfccee772ff1a539d7910b4",
+    "archive_sha256": "ee37ab95d6ecd202f86ae954ad23d240559d684b671691eae4255a40840fd156",
+    "files": [
+      {
+        "file": "LICENSE",
+        "sha256": "eee471006152062bdf54f958503ac9cc5230e7f6d005a9247bc2f4c7caceec5e"
+      },
+      {
+        "file": "selection/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "selection/__main__.py",
+        "sha256": "8af1e9af9acf4bb2e26be20798c193880475dfe64a2529a86172a287ab05074b"
+      },
+      {
+        "file": "selection/algorithms/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "file": "selection/algorithms/anytime_algorithm.py",
+        "sha256": "3c62d5f3bd5bf3ef5cdc8cee03f7d64bf5dad0dbeabb5c96a22c03357eb6982d"
+      },
+      {
+        "file": "selection/algorithms/auto_admin_algorithm.py",
+        "sha256": "1e3819dd6c0a14d3e53b19fc842cf9998bf13d7ea11e22ec9103e0fa79f43610"
+      },
+      {
+        "file": "selection/algorithms/cophy_input_generation.py",
+        "sha256": "57d8f93e254984a0065fc8c021a9b0262c75829341135f67a638e0bea4e72345"
+      },
+      {
+        "file": "selection/algorithms/db2advis_algorithm.py",
+        "sha256": "36035e328b0adf68e38b6790da20bd7e43ffa023bd3c0341c4a6b65f40f96599"
+      },
+      {
+        "file": "selection/algorithms/dexter_algorithm.py",
+        "sha256": "dc8e55ab5373af360ef7a00cc60cd8d297802596fdd52ad026d3d650e329cc9b"
+      },
+      {
+        "file": "selection/algorithms/drop_heuristic_algorithm.py",
+        "sha256": "bcaf240c4e5bfa405ec6668c2dbea97f925523f8a79d124610f30440c6107da1"
+      },
+      {
+        "file": "selection/algorithms/example_algorithm.py",
+        "sha256": "179397dead2b6f49fa2e86e08a9215ddf5df428a2f5965e6068ee2a13bbe2501"
+      },
+      {
+        "file": "selection/algorithms/extend_algorithm.py",
+        "sha256": "54d8ae88e436eff99443866a32c7cd79132fd4a55b78b6dd835ecea7ac6254eb"
+      },
+      {
+        "file": "selection/algorithms/extend_algorithm_anytime.py",
+        "sha256": "d6452596019bb020bde73b49d0fd95f8f6e76f279d28cb4a163262c7e32a6d8b"
+      },
+      {
+        "file": "selection/algorithms/relaxation_algorithm.py",
+        "sha256": "6b64894f62e778ee59b98dc9a262b799e9382a897acccbdf026e3ae9172029a0"
+      },
+      {
+        "file": "selection/benchmark.py",
+        "sha256": "1c2b7dfa354880d1b9721e6127cf38a118ea9099e30759099e98839391f7e394"
+      },
+      {
+        "file": "selection/candidate_generation.py",
+        "sha256": "b1f47f47d254f97c62d7615772e86146122c15c40e162b20098bac2531e4b6a3"
+      },
+      {
+        "file": "selection/cost_evaluation.py",
+        "sha256": "9740a56560b674cb4e10cf06217bbd3930e2d1b2b16527a8148ec1e0e1571cbc"
+      },
+      {
+        "file": "selection/database_connector.py",
+        "sha256": "4bf5f6480b198f13fa62d7c726ca26620a86b4508601d296dd55f051e6fa8a10"
+      },
+      {
+        "file": "selection/dbms/hana_dbms.py",
+        "sha256": "0751d8df5e277fb981e0ea56c9b2530ed87355c2ece32512e7f7348d23f87c56"
+      },
+      {
+        "file": "selection/dbms/postgres_dbms.py",
+        "sha256": "9eceb9b1dc7a2bc80a29b7fd54d35373e33c794799212ee5540a26ccf5ca9a30"
+      },
+      {
+        "file": "selection/index.py",
+        "sha256": "bd3350beb3b2675ddadfd4ba54b933182f00256659edf1b32967e5abd3c0ff34"
+      },
+      {
+        "file": "selection/index_selection_evaluation.py",
+        "sha256": "cea028f07f7ec2cf1eebd57415fc7bfaa4d62b45efbd4f5904e223f36a7205b1"
+      },
+      {
+        "file": "selection/query_generator.py",
+        "sha256": "a9a56104bb0e2d8e6a655769cee9b636020d534625aca7f4202b2f38ea4ee717"
+      },
+      {
+        "file": "selection/result_parser.py",
+        "sha256": "1d35b239b7425f006d73f2527d30dad00ad8449c91492f808a373b9d9a1af609"
+      },
+      {
+        "file": "selection/selection_algorithm.py",
+        "sha256": "9fdc3467b9b2849538910b250fd727c90115f6f1649ed7998102abf2b0938d11"
+      },
+      {
+        "file": "selection/table_generator.py",
+        "sha256": "853c9251ed29e3d9c4ae1deff1b1164232fb77296300292c737c76091c5d67db"
+      },
+      {
+        "file": "selection/utils.py",
+        "sha256": "a456fd9cf8b0dca646680c75a9d2558377ef0aeaab519d9762f1e8da422ec295"
+      },
+      {
+        "file": "selection/what_if_index_creation.py",
+        "sha256": "e4e8303809f23b9711e752c0199755c8333b49a8621acc1648596703a194d207"
+      },
+      {
+        "file": "selection/workload.py",
+        "sha256": "2b12046cb9dbd3f794fe64b09d33a1b20ab1b167ff059e546ddbecc858a76dab"
+      },
+      {
+        "file": "selection/workload_parser.py",
+        "sha256": "24fc84a4d7f1d0b7ae89400564cf7c71c6932466d13ef81b320600984863fe7d"
+      }
+    ]
+  },
+  "protocol_sha256": "7960291075ca5d00538fec36df687ee557e70977a5b17d214efe18db544b4306",
+  "analysis_plan_sha256": "23078dc6c037e3139b3d55317bbef7245cf8da3c21676431f978e4cacf40ed79",
+  "free_disk_gib": {
+    "E:\\": 35.24123764038086
+  },
+  "database_sources": "DuckDB 1.4.2 tpch extension; standard generator with modified subset of 8 SQL templates; not a TPC-certified result",
+  "biological_claim": "fixed complete connectome, LIF approximation, artificial input/output, plastic readout only",
+  "learning_budget": "20 final runs x 50000 episodes; no additional V2 hyperparameter search after inspecting test outcomes",
+  "solver_change": "event-based CSC propagation added after train-only equivalence/speed checks and before test metrics; old partial dense feature extraction discarded"
+}

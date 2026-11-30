@@ -1,0 +1,3378 @@
+[
+  {
+    "scale_index": 0,
+    "bank_index": 0,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 18942.95,
+    "cost_after": 15867.72,
+    "seconds": 0.03383489977568388
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 0,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 26323.46,
+    "cost_after": 18598.82,
+    "seconds": 0.003497699275612831
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 0,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24641.99,
+    "cost_after": 15007.38,
+    "seconds": 0.0031880000606179237
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 0,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 25248.27,
+    "cost_after": 19960.24,
+    "seconds": 0.005920999683439732
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 0,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30390.55,
+    "cost_after": 20737.75,
+    "seconds": 0.0038395998999476433
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 0,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 21256.97,
+    "cost_after": 13395.54,
+    "seconds": 0.004302999936044216
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 0,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.76,
+    "cost_after": 6288.76,
+    "seconds": 0.004905699752271175
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 0,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.0036920998245477676
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 1,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 23632.97,
+    "cost_after": 19201.39,
+    "seconds": 0.003812200389802456
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 1,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 26396.58,
+    "cost_after": 20816.75,
+    "seconds": 0.0034440001472830772
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 1,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24657.7,
+    "cost_after": 15074.23,
+    "seconds": 0.0030114995315670967
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 1,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 25096.25,
+    "cost_after": 20004.95,
+    "seconds": 0.00428249966353178
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 1,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30397.59,
+    "cost_after": 20813.13,
+    "seconds": 0.003695799969136715
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 1,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 21314.01,
+    "cost_after": 13346.95,
+    "seconds": 0.0032592006027698517
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 1,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.76,
+    "cost_after": 6289.08,
+    "seconds": 0.004670900292694569
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 1,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.003459800034761429
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 2,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 19791.41,
+    "cost_after": 16465.17,
+    "seconds": 0.004013500176370144
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 2,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 26297.53,
+    "cost_after": 17706.95,
+    "seconds": 0.0031441999599337578
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 2,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24637.84,
+    "cost_after": 15065.73,
+    "seconds": 0.0027713002637028694
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 2,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 25191.31,
+    "cost_after": 19925.1,
+    "seconds": 0.004142199642956257
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 2,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30400.35,
+    "cost_after": 20823.05,
+    "seconds": 0.0032931994646787643
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 2,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 21203.28,
+    "cost_after": 13277.38,
+    "seconds": 0.0032402994111180305
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 2,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.77,
+    "cost_after": 6411.68,
+    "seconds": 0.0048013003543019295
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 2,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.003432200290262699
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 3,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      9
+    ],
+    "cost_before": 27307.14,
+    "cost_after": 20746.29,
+    "seconds": 0.003621799871325493
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 3,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 21520.29,
+    "cost_after": 12163.45,
+    "seconds": 0.003128000535070896
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 3,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24637.86,
+    "cost_after": 15124.64,
+    "seconds": 0.0031252996996045113
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 3,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 24834.13,
+    "cost_after": 17115.26,
+    "seconds": 0.004474400542676449
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 3,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30400.15,
+    "cost_after": 20904.21,
+    "seconds": 0.003293599933385849
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 3,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 21100.53,
+    "cost_after": 12190.69,
+    "seconds": 0.003065899945795536
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 3,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.79,
+    "cost_after": 6525.93,
+    "seconds": 0.004834500141441822
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 3,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.0037456005811691284
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 4,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 23233.34,
+    "cost_after": 18976.71,
+    "seconds": 0.003929500468075275
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 4,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 26192.76,
+    "cost_after": 24209.94,
+    "seconds": 0.003136800602078438
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 4,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24666.67,
+    "cost_after": 15090.67,
+    "seconds": 0.0027451002970337868
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 4,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 25299.1,
+    "cost_after": 20237.47,
+    "seconds": 0.004385999403893948
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 4,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30399.84,
+    "cost_after": 20845.88,
+    "seconds": 0.0032969992607831955
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 4,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 21497.87,
+    "cost_after": 13527.56,
+    "seconds": 0.00348029937595129
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 4,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.74,
+    "cost_after": 6117.26,
+    "seconds": 0.004576300270855427
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 4,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.0035938993096351624
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 5,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      9
+    ],
+    "cost_before": 24916.75,
+    "cost_after": 19754.66,
+    "seconds": 0.003778500482439995
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 5,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 26407.8,
+    "cost_after": 21106.8,
+    "seconds": 0.003166399896144867
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 5,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24640.12,
+    "cost_after": 15094.19,
+    "seconds": 0.002800700254738331
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 5,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 25109.96,
+    "cost_after": 20005.24,
+    "seconds": 0.004184899851679802
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 5,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30393.31,
+    "cost_after": 20824.54,
+    "seconds": 0.0035990001633763313
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 5,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 21340.63,
+    "cost_after": 13286.09,
+    "seconds": 0.003124999813735485
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 5,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.77,
+    "cost_after": 6415.36,
+    "seconds": 0.0045576998963952065
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 5,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.0033510997891426086
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 6,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      9
+    ],
+    "cost_before": 26923.66,
+    "cost_after": 20615.27,
+    "seconds": 0.0036743003875017166
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 6,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 22970.51,
+    "cost_after": 13164.9,
+    "seconds": 0.00321120023727417
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 6,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24655.9,
+    "cost_after": 15191.47,
+    "seconds": 0.0027498994022607803
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 6,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 24856.36,
+    "cost_after": 18530.86,
+    "seconds": 0.004079200327396393
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 6,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30407.82,
+    "cost_after": 20948.3,
+    "seconds": 0.0032085003331303596
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 6,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 21110.75,
+    "cost_after": 12375.98,
+    "seconds": 0.0035055996850132942
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 6,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.77,
+    "cost_after": 6419.45,
+    "seconds": 0.004490399733185768
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 6,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.0033003995195031166
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 7,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 22424.25,
+    "cost_after": 18361.85,
+    "seconds": 0.0035902000963687897
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 7,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 23474.68,
+    "cost_after": 13509.64,
+    "seconds": 0.0031237993389368057
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 7,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24669.5,
+    "cost_after": 15111.87,
+    "seconds": 0.0029448997229337692
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 7,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 24864.31,
+    "cost_after": 19021.45,
+    "seconds": 0.004052700474858284
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 7,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30393.72,
+    "cost_after": 20832.39,
+    "seconds": 0.003219899721443653
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 7,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 21136.12,
+    "cost_after": 12750.71,
+    "seconds": 0.0030077993869781494
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 7,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.76,
+    "cost_after": 6296.74,
+    "seconds": 0.004771499894559383
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 7,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.0037543000653386116
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 8,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 23388.48,
+    "cost_after": 19078.07,
+    "seconds": 0.003995399922132492
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 8,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 26187.71,
+    "cost_after": 24193.94,
+    "seconds": 0.0030830996111035347
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 8,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24644.64,
+    "cost_after": 15074.39,
+    "seconds": 0.002751000225543976
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 8,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 25274.5,
+    "cost_after": 20201.93,
+    "seconds": 0.004150800406932831
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 8,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30398.92,
+    "cost_after": 20844.6,
+    "seconds": 0.0032016998156905174
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 8,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 21476.01,
+    "cost_after": 13466.28,
+    "seconds": 0.0033609000965952873
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 8,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.76,
+    "cost_after": 6293.16,
+    "seconds": 0.004535000771284103
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 8,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.0033094994723796844
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 9,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 21413.02,
+    "cost_after": 17758.87,
+    "seconds": 0.003664799965918064
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 9,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 26171.33,
+    "cost_after": 22906.39,
+    "seconds": 0.0030722999945282936
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 9,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24652.94,
+    "cost_after": 15107.75,
+    "seconds": 0.002713000401854515
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 9,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 25194.57,
+    "cost_after": 20091.45,
+    "seconds": 0.004182100296020508
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 9,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30400.46,
+    "cost_after": 20845.52,
+    "seconds": 0.003342600539326668
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 9,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 21431.13,
+    "cost_after": 13337.1,
+    "seconds": 0.003180599771440029
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 9,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.76,
+    "cost_after": 6293.24,
+    "seconds": 0.0045500993728637695
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 9,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.0034718001261353493
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 10,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 20537.04,
+    "cost_after": 17078.63,
+    "seconds": 0.0036035003140568733
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 10,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 26315.4,
+    "cost_after": 24577.33,
+    "seconds": 0.0033688992261886597
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 10,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24664.53,
+    "cost_after": 15096.48,
+    "seconds": 0.002770199440419674
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 10,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 25603.24,
+    "cost_after": 20786.36,
+    "seconds": 0.0040413998067379
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 10,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30394.74,
+    "cost_after": 20839.23,
+    "seconds": 0.0037484997883439064
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 10,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 22020.26,
+    "cost_after": 14997.34,
+    "seconds": 0.003029400482773781
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 10,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.74,
+    "cost_after": 6115.19,
+    "seconds": 0.0045427000150084496
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 10,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.0033162999898195267
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 11,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      9
+    ],
+    "cost_before": 26863.54,
+    "cost_after": 19961.43,
+    "seconds": 0.0038961004465818405
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 11,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 26413.11,
+    "cost_after": 24869.5,
+    "seconds": 0.0030188001692295074
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 11,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24654.17,
+    "cost_after": 15202.49,
+    "seconds": 0.0027063004672527313
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 11,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 25968.42,
+    "cost_after": 21346.0,
+    "seconds": 0.004223799332976341
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 11,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30408.85,
+    "cost_after": 20954.4,
+    "seconds": 0.003265700303018093
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 11,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 22487.63,
+    "cost_after": 16315.09,
+    "seconds": 0.0030119996517896652
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 11,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.76,
+    "cost_after": 6293.17,
+    "seconds": 0.00447429995983839
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 11,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.0032631000503897667
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 12,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      9
+    ],
+    "cost_before": 27069.01,
+    "cost_after": 21043.63,
+    "seconds": 0.0035795997828245163
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 12,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 26472.07,
+    "cost_after": 25045.56,
+    "seconds": 0.0030527999624609947
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 12,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24638.85,
+    "cost_after": 15187.58,
+    "seconds": 0.002692100591957569
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 12,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 26188.69,
+    "cost_after": 21683.37,
+    "seconds": 0.004141399636864662
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 12,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30400.76,
+    "cost_after": 20934.56,
+    "seconds": 0.0031617004424333572
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 12,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 22760.15,
+    "cost_after": 17081.53,
+    "seconds": 0.003058900125324726
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 12,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.74,
+    "cost_after": 6117.34,
+    "seconds": 0.004842199385166168
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 12,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.0033230995759367943
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 13,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      9
+    ],
+    "cost_before": 27016.94,
+    "cost_after": 20516.05,
+    "seconds": 0.0035457005724310875
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 13,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 26428.26,
+    "cost_after": 24913.47,
+    "seconds": 0.003100600093603134
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 13,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 24640.98,
+    "cost_after": 15180.62,
+    "seconds": 0.0034272996708750725
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 13,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 26024.98,
+    "cost_after": 21431.39,
+    "seconds": 0.004131600260734558
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 13,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 30404.75,
+    "cost_after": 20937.91,
+    "seconds": 0.0032301004976034164
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 13,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 22570.91,
+    "cost_after": 16550.85,
+    "seconds": 0.0032329000532627106
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 13,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 30397.76,
+    "cost_after": 6292.79,
+    "seconds": 0.0045924000442028046
+  },
+  {
+    "scale_index": 0,
+    "bank_index": 13,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 7133.98,
+    "cost_after": 1400.5,
+    "seconds": 0.0033454997465014458
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 0,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 58540.94,
+    "cost_after": 49079.75,
+    "seconds": 0.01817960012704134
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 0,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 78756.02,
+    "cost_after": 53573.12,
+    "seconds": 0.003508400171995163
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 0,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73794.2,
+    "cost_after": 44987.2,
+    "seconds": 0.0029808003455400467
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 0,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 74839.63,
+    "cost_after": 59772.15,
+    "seconds": 0.00548890046775341
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 0,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91554.09,
+    "cost_after": 62783.86,
+    "seconds": 0.0035819998010993004
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 0,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 63668.81,
+    "cost_after": 40097.55,
+    "seconds": 0.004101499915122986
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 0,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.35,
+    "cost_after": 19239.99,
+    "seconds": 0.004580700770020485
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 0,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.003383600153028965
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 1,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 70997.6,
+    "cost_after": 57822.83,
+    "seconds": 0.003614499233663082
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 1,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 78859.52,
+    "cost_after": 56572.1,
+    "seconds": 0.0030803997069597244
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 1,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73844.08,
+    "cost_after": 45517.82,
+    "seconds": 0.0027053002268075943
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 1,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 74970.49,
+    "cost_after": 59838.44,
+    "seconds": 0.004269000142812729
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 1,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91589.3,
+    "cost_after": 63256.37,
+    "seconds": 0.0031856000423431396
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 1,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 63927.86,
+    "cost_after": 39771.77,
+    "seconds": 0.0030977996066212654
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 1,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.32,
+    "cost_after": 18998.52,
+    "seconds": 0.004484999924898148
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 1,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.003289399668574333
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 2,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 61367.58,
+    "cost_after": 51085.68,
+    "seconds": 0.0035983994603157043
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 2,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 78621.93,
+    "cost_after": 48362.41,
+    "seconds": 0.0033935997635126114
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 2,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73781.76,
+    "cost_after": 45276.5,
+    "seconds": 0.002792700193822384
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 2,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 75381.0,
+    "cost_after": 59593.95,
+    "seconds": 0.004090700298547745
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 2,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91576.75,
+    "cost_after": 63059.51,
+    "seconds": 0.0031867995858192444
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 2,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 63572.78,
+    "cost_after": 39941.86,
+    "seconds": 0.002974599599838257
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 2,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.45,
+    "cost_after": 19602.56,
+    "seconds": 0.0044638002291321754
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 2,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.0032780002802610397
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 3,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      9
+    ],
+    "cost_before": 81284.64,
+    "cost_after": 62911.36,
+    "seconds": 0.0035162996500730515
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 3,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 63764.14,
+    "cost_after": 34225.53,
+    "seconds": 0.0030299993231892586
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 3,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73782.37,
+    "cost_after": 45373.2,
+    "seconds": 0.002685200423002243
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 3,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 74276.06,
+    "cost_after": 51096.02,
+    "seconds": 0.004099199548363686
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 3,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91598.55,
+    "cost_after": 63093.23,
+    "seconds": 0.003202499821782112
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 3,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 63193.53,
+    "cost_after": 36166.59,
+    "seconds": 0.00303100049495697
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 3,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.45,
+    "cost_after": 19599.69,
+    "seconds": 0.0044879000633955
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 3,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.003303900361061096
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 4,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 69376.21,
+    "cost_after": 56727.6,
+    "seconds": 0.003890199586749077
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 4,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 78299.35,
+    "cost_after": 69323.16,
+    "seconds": 0.0031303996220231056
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 4,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73873.97,
+    "cost_after": 45489.33,
+    "seconds": 0.00273049995303154
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 4,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 75622.51,
+    "cost_after": 60506.94,
+    "seconds": 0.004069299437105656
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 4,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91586.43,
+    "cost_after": 63217.74,
+    "seconds": 0.003308200277388096
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 4,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 64491.91,
+    "cost_after": 40760.12,
+    "seconds": 0.0030201999470591545
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 4,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.35,
+    "cost_after": 19238.39,
+    "seconds": 0.004492099396884441
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 4,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.003306799568235874
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 5,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      9
+    ],
+    "cost_before": 77122.3,
+    "cost_after": 61113.29,
+    "seconds": 0.003560899756848812
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 5,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 78221.81,
+    "cost_after": 61314.23,
+    "seconds": 0.0030472995713353157
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 5,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73791.45,
+    "cost_after": 45538.27,
+    "seconds": 0.0027152998372912407
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 5,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 75208.91,
+    "cost_after": 59925.22,
+    "seconds": 0.004061699844896793
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 5,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91610.35,
+    "cost_after": 63388.47,
+    "seconds": 0.0031912997364997864
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 5,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 64004.82,
+    "cost_after": 39543.87,
+    "seconds": 0.002997400239109993
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 5,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.45,
+    "cost_after": 19603.78,
+    "seconds": 0.004672699607908726
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 5,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.0033799000084400177
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 6,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      9
+    ],
+    "cost_before": 80662.53,
+    "cost_after": 64119.01,
+    "seconds": 0.0035538002848625183
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 6,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 67102.46,
+    "cost_after": 36466.32,
+    "seconds": 0.00303800031542778
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 6,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73831.55,
+    "cost_after": 45213.91,
+    "seconds": 0.0026986999437212944
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 6,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 74328.89,
+    "cost_after": 54490.75,
+    "seconds": 0.004443800076842308
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 6,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91580.49,
+    "cost_after": 62992.6,
+    "seconds": 0.0032757995650172234
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 6,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 63209.25,
+    "cost_after": 36483.01,
+    "seconds": 0.0030685998499393463
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 6,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.45,
+    "cost_after": 19602.73,
+    "seconds": 0.0044921999797225
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 6,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.0033058999106287956
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 7,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 69179.52,
+    "cost_after": 56662.85,
+    "seconds": 0.003645000047981739
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 7,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 70229.26,
+    "cost_after": 38571.35,
+    "seconds": 0.003055499866604805
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 7,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73880.51,
+    "cost_after": 45505.4,
+    "seconds": 0.002704099752008915
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 7,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 74380.8,
+    "cost_after": 57695.68,
+    "seconds": 0.003973799757659435
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 7,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91604.39,
+    "cost_after": 63177.65,
+    "seconds": 0.0032815998420119286
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 7,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 63356.55,
+    "cost_after": 38629.06,
+    "seconds": 0.0030414005741477013
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 7,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.42,
+    "cost_after": 19724.44,
+    "seconds": 0.004509299993515015
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 7,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.003283900208771229
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 8,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 69902.28,
+    "cost_after": 57084.23,
+    "seconds": 0.0035704001784324646
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 8,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 78276.97,
+    "cost_after": 67086.99,
+    "seconds": 0.0032808994874358177
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 8,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73805.34,
+    "cost_after": 45412.72,
+    "seconds": 0.002897900529205799
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 8,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 75503.07,
+    "cost_after": 60337.97,
+    "seconds": 0.004058999940752983
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 8,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91588.64,
+    "cost_after": 63187.15,
+    "seconds": 0.0032140007242560387
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 8,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 64409.65,
+    "cost_after": 40526.67,
+    "seconds": 0.0029950998723506927
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 8,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.38,
+    "cost_after": 19479.71,
+    "seconds": 0.004492799751460552
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 8,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.0035489993169903755
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 9,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 63914.26,
+    "cost_after": 52989.58,
+    "seconds": 0.003579099662601948
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 9,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 78240.06,
+    "cost_after": 63268.74,
+    "seconds": 0.0030392995104193687
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 9,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73827.62,
+    "cost_after": 45342.21,
+    "seconds": 0.00293899979442358
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 9,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 75306.23,
+    "cost_after": 60061.86,
+    "seconds": 0.004088100045919418
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 9,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91574.33,
+    "cost_after": 63037.88,
+    "seconds": 0.003238399513065815
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 9,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 64112.01,
+    "cost_after": 39687.58,
+    "seconds": 0.002988399937748909
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 9,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.4,
+    "cost_after": 19600.7,
+    "seconds": 0.004470500163733959
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 9,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.003303700126707554
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 10,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      6,
+      9
+    ],
+    "cost_before": 63573.82,
+    "cost_after": 52885.83,
+    "seconds": 0.0035888999700546265
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 10,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 78630.78,
+    "cost_after": 73373.64,
+    "seconds": 0.0030629998072981834
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 10,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73864.28,
+    "cost_after": 45411.09,
+    "seconds": 0.002683100290596485
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 10,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 76530.81,
+    "cost_after": 62135.64,
+    "seconds": 0.004065600223839283
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 10,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91591.83,
+    "cost_after": 63071.48,
+    "seconds": 0.00318130012601614
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 10,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 65962.26,
+    "cost_after": 44903.24,
+    "seconds": 0.00304500013589859
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 10,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.43,
+    "cost_after": 19465.09,
+    "seconds": 0.004502899944782257
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 10,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.0035357000306248665
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 11,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      9
+    ],
+    "cost_before": 80501.0,
+    "cost_after": 62222.75,
+    "seconds": 0.0035419994965195656
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 11,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 78923.17,
+    "cost_after": 74299.97,
+    "seconds": 0.0032016001641750336
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 11,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73825.62,
+    "cost_after": 45186.75,
+    "seconds": 0.0028477003797888756
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 11,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 77725.69,
+    "cost_after": 63964.45,
+    "seconds": 0.00400489941239357
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 11,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91578.4,
+    "cost_after": 63023.89,
+    "seconds": 0.0035060998052358627
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 11,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 67323.89,
+    "cost_after": 48737.24,
+    "seconds": 0.002966400235891342
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 11,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.4,
+    "cost_after": 19593.49,
+    "seconds": 0.004525000229477882
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 11,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.003631100058555603
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 12,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      9
+    ],
+    "cost_before": 80820.17,
+    "cost_after": 63335.92,
+    "seconds": 0.003602399490773678
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 12,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 79085.75,
+    "cost_after": 74814.05,
+    "seconds": 0.0030302992090582848
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 12,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73783.12,
+    "cost_after": 45342.39,
+    "seconds": 0.0026725996285676956
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 12,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 78390.05,
+    "cost_after": 64980.33,
+    "seconds": 0.003997299820184708
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 12,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91600.1,
+    "cost_after": 63121.73,
+    "seconds": 0.003182400017976761
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 12,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 68139.89,
+    "cost_after": 51037.02,
+    "seconds": 0.003046800382435322
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 12,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.34,
+    "cost_after": 19123.53,
+    "seconds": 0.004437699913978577
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 12,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.0032412000000476837
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 13,
+    "query_index": 0,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_mktsegment)",
+      "CREATE INDEX ON public.lineitem USING btree (l_orderkey)"
+    ],
+    "matched": [
+      9
+    ],
+    "cost_before": 80635.49,
+    "cost_after": 61439.45,
+    "seconds": 0.0036402996629476547
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 13,
+    "query_index": 1,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)"
+    ],
+    "matched": [
+      6
+    ],
+    "cost_before": 78967.48,
+    "cost_after": 74442.66,
+    "seconds": 0.0030816001817584038
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 13,
+    "query_index": 2,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 73790.1,
+    "cost_after": 45348.29,
+    "seconds": 0.0028189998120069504
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 13,
+    "query_index": 3,
+    "statements": [
+      "CREATE INDEX ON public.orders USING btree (o_orderdate)",
+      "CREATE INDEX ON public.lineitem USING btree (l_returnflag)"
+    ],
+    "matched": [
+      3,
+      6
+    ],
+    "cost_before": 77906.79,
+    "cost_after": 64243.94,
+    "seconds": 0.004031499847769737
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 13,
+    "query_index": 4,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_receiptdate)"
+    ],
+    "matched": [
+      1
+    ],
+    "cost_before": 91601.2,
+    "cost_after": 63106.35,
+    "seconds": 0.0032131001353263855
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 13,
+    "query_index": 5,
+    "statements": [
+      "CREATE INDEX ON public.lineitem USING btree (l_shipdate)"
+    ],
+    "matched": [
+      0
+    ],
+    "cost_before": 67574.85,
+    "cost_after": 49447.06,
+    "seconds": 0.003071499988436699
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 13,
+    "query_index": 6,
+    "statements": [
+      "CREATE INDEX ON public.part USING btree (p_brand)",
+      "CREATE INDEX ON public.part USING btree (p_size)",
+      "CREATE INDEX ON public.part USING btree (p_container)",
+      "CREATE INDEX ON public.lineitem USING btree (l_partkey)"
+    ],
+    "matched": [
+      2
+    ],
+    "cost_before": 91073.45,
+    "cost_after": 19604.05,
+    "seconds": 0.004491199739277363
+  },
+  {
+    "scale_index": 1,
+    "bank_index": 13,
+    "query_index": 7,
+    "statements": [
+      "CREATE INDEX ON public.customer USING btree (c_acctbal)",
+      "CREATE INDEX ON public.orders USING btree (o_custkey)"
+    ],
+    "matched": [
+      7
+    ],
+    "cost_before": 21100.52,
+    "cost_after": 4168.89,
+    "seconds": 0.0032766005024313927
+  }
+]

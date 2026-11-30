@@ -1,0 +1,22 @@
+{
+  "generator": "duckdb-tpch",
+  "duckdb": "1.4.2",
+  "scale": 0.3,
+  "schema_version": 1,
+  "primary_keys": true,
+  "foreign_keys": true,
+  "database": "flyindex_research_sf0_3",
+  "rows": {
+    "region": 5,
+    "nation": 25,
+    "supplier": 3000,
+    "customer": 45000,
+    "part": 60000,
+    "partsupp": 240000,
+    "orders": 450000,
+    "lineitem": 1800093
+  },
+  "postgres": "PostgreSQL 17.11 on x86_64-windows, compiled by msvc-19.44.35228, 64-bit",
+  "database_bytes": 488756915,
+  "constraints": 18
+}

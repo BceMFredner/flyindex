@@ -1,0 +1,78 @@
+{
+  "applied": false,
+  "seed": 11,
+  "proposal_action": 62,
+  "action": 46,
+  "mask": 161,
+  "workload": {
+    "frequencies": {
+      "customer_orders": 15,
+      "recent_orders": 5,
+      "rare_status": 2,
+      "region_join": 3,
+      "product_items": 25,
+      "customer_recent": 12,
+      "order_items": 5,
+      "status_recent": 4,
+      "region_customers": 2,
+      "region_status_join": 2,
+      "scan_aggregate": 5,
+      "date_range": 5
+    },
+    "write_fraction": 0.1
+  },
+  "normalized_context": [
+    0.1764705926179886,
+    0.05882352963089943,
+    0.0235294122248888,
+    0.03529411926865578,
+    0.29411765933036804,
+    0.1411764770746231,
+    0.05882352963089943,
+    0.0470588244497776,
+    0.0235294122248888,
+    0.0235294122248888,
+    0.05882352963089943,
+    0.05882352963089943,
+    0.10000000149011612
+  ],
+  "statements": [
+    "CREATE INDEX fi_orders_customer_id ON orders (customer_id)",
+    "CREATE INDEX fi_items_product_id ON items (product_id)",
+    "CREATE INDEX fi_customers_region ON customers (region)"
+  ],
+  "estimated_cost_before": 11224.955041435956,
+  "estimated_cost_after": 3772.8041619498094,
+  "estimated_reward": 0.6255930662155151,
+  "estimated_index_bytes": 28557312,
+  "actual_index_bytes": null,
+  "seconds_including_brain_loading": 2.3818541998043656,
+  "activity": {
+    "spikes": 27393,
+    "active_neurons": 9311,
+    "mean_hz": 2.469813823699951,
+    "non_sensor_spikes": 18879
+  },
+  "config_fingerprint": "3b1d35383589edc8",
+  "propagation": "event",
+  "verification": {
+    "action": 46,
+    "expected_reward": 0.6255930662155151,
+    "cost_before": 11224.955041435956,
+    "cost_after": 3772.8041619498094,
+    "estimated_index_bytes": 28557312,
+    "verified_configurations": 8,
+    "planner_explain_calls": 96,
+    "evaluated_actions": [
+      0,
+      62,
+      46,
+      28,
+      13,
+      54,
+      19,
+      64
+    ]
+  },
+  "cost_source": "live_hypopg"
+}

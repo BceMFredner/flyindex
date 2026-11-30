@@ -1,0 +1,162 @@
+[
+  {
+    "key": "agarwal",
+    "number": 1,
+    "authors": "Agarwal R., Schwarzer M., Castro P. S. et al.",
+    "title": "Deep Reinforcement Learning at the Edge of the Statistical Precipice",
+    "venue": "Advances in Neural Information Processing Systems. 2021. Vol. 34",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/f514cec81cb148559cf475e7426eed5e-Abstract.html"
+  },
+  {
+    "key": "dorkenwald",
+    "number": 2,
+    "authors": "Dorkenwald S., Matsliah A., Sterling A. R. et al.",
+    "title": "Neuronal wiring diagram of an adult brain",
+    "venue": "Nature. 2024. Vol. 634",
+    "url": "https://doi.org/10.1038/s41586-024-07558-y"
+  },
+  {
+    "key": "eckstein",
+    "number": 3,
+    "authors": "Eckstein N., Bates A. S., Champion A. et al.",
+    "title": "Neurotransmitter classification from electron microscopy images at synaptic sites in Drosophila melanogaster",
+    "venue": "Cell. 2024. Vol. 187. P. 2574–2594.e23",
+    "url": "https://doi.org/10.1016/j.cell.2024.03.016"
+  },
+  {
+    "key": "efron",
+    "number": 4,
+    "authors": "Efron B.",
+    "title": "Bootstrap Methods: Another Look at the Jackknife",
+    "venue": "The Annals of Statistics. 1979. Vol. 7, no. 1. P. 1–26",
+    "url": "https://doi.org/10.1214/aos/1176344552"
+  },
+  {
+    "key": "harris",
+    "number": 5,
+    "authors": "Harris C. R., Millman K. J., van der Walt S. J. et al.",
+    "title": "Array programming with NumPy",
+    "venue": "Nature. 2020. Vol. 585. P. 357–362",
+    "url": "https://doi.org/10.1038/s41586-020-2649-2"
+  },
+  {
+    "key": "kakaria",
+    "number": 6,
+    "authors": "Kakaria K. S., de Bivort B. L.",
+    "title": "Ring Attractor Dynamics Emerge from a Spiking Model of the Entire Protocerebral Bridge",
+    "venue": "Frontiers in Behavioral Neuroscience. 2017. Vol. 11. Article 8",
+    "url": "https://doi.org/10.3389/fnbeh.2017.00008"
+  },
+  {
+    "key": "mirror",
+    "number": 7,
+    "authors": "Kossmann J., Halfpap S., Jankrift M., Schlosser R.",
+    "title": "Magic mirror in my hand, which is the best in the land? An Experimental Evaluation of Index Selection Algorithms",
+    "venue": "Proceedings of the VLDB Endowment. 2020. Vol. 13, no. 11. P. 2382–2395",
+    "url": "https://doi.org/10.14778/3407790.3407832"
+  },
+  {
+    "key": "swirl",
+    "number": 8,
+    "authors": "Kossmann J., Kastius A., Schlosser R.",
+    "title": "SWIRL: Selection of Workload-aware Indexes using Reinforcement Learning",
+    "venue": "Proceedings of EDBT. 2022. P. 155–168",
+    "url": "https://doi.org/10.48786/edbt.2022.06"
+  },
+  {
+    "key": "lan",
+    "number": 9,
+    "authors": "Lan H., Bao Z., Peng Y.",
+    "title": "An Index Advisor Using Deep Reinforcement Learning",
+    "venue": "Proceedings of CIKM. 2020. P. 2105–2108",
+    "url": "https://doi.org/10.1145/3340531.3412106"
+  },
+  {
+    "key": "maass",
+    "number": 10,
+    "authors": "Maass W., Natschläger T., Markram H.",
+    "title": "Real-Time Computing Without Stable States: A New Framework for Neural Computation Based on Perturbations",
+    "venue": "Neural Computation. 2002. Vol. 14, no. 11. P. 2531–2560",
+    "url": "https://doi.org/10.1162/089976602760407955"
+  },
+  {
+    "key": "mnih",
+    "number": 11,
+    "authors": "Mnih V., Kavukcuoglu K., Silver D. et al.",
+    "title": "Human-level control through deep reinforcement learning",
+    "venue": "Nature. 2015. Vol. 518. P. 529–533",
+    "url": "https://doi.org/10.1038/nature14236"
+  },
+  {
+    "key": "raffin",
+    "number": 12,
+    "authors": "Raffin A., Hill A., Gleave A. et al.",
+    "title": "Stable-Baselines3: Reliable Reinforcement Learning Implementations",
+    "venue": "Journal of Machine Learning Research. 2021. Vol. 22, no. 268. P. 1–8",
+    "url": "https://www.jmlr.org/papers/v22/20-1364.html"
+  },
+  {
+    "key": "schlegel",
+    "number": 13,
+    "authors": "Schlegel P., Yin Y., Bates A. S. et al.",
+    "title": "Whole-brain annotation and multi-connectome cell typing of Drosophila",
+    "venue": "Nature. 2024. Vol. 634",
+    "url": "https://doi.org/10.1038/s41586-024-07686-5"
+  },
+  {
+    "key": "schlosser",
+    "number": 14,
+    "authors": "Schlosser R., Kossmann J., Boissier M.",
+    "title": "Efficient Scalable Multi-attribute Index Selection Using Recursive Strategies",
+    "venue": "Proceedings of ICDE. 2019. P. 1238–1249",
+    "url": "https://doi.org/10.1109/ICDE.2019.00113"
+  },
+  {
+    "key": "shiu",
+    "number": 15,
+    "authors": "Shiu P. K., Sterne G. R., Spiller N. et al.",
+    "title": "A Drosophila computational brain model reveals sensorimotor processing",
+    "venue": "Nature. 2024. Vol. 634. P. 210–219",
+    "url": "https://doi.org/10.1038/s41586-024-07763-9"
+  },
+  {
+    "key": "tanaka",
+    "number": 16,
+    "authors": "Tanaka G., Yamane T., Héroux J. B. et al.",
+    "title": "Recent advances in physical reservoir computing: A review",
+    "venue": "Neural Networks. 2019. Vol. 115. P. 100–123",
+    "url": "https://doi.org/10.1016/j.neunet.2019.03.005"
+  },
+  {
+    "key": "valentin",
+    "number": 17,
+    "authors": "Valentin G., Zuliani M., Zilio D. C. et al.",
+    "title": "DB2 Advisor: An Optimizer Smart Enough to Recommend Its Own Indexes",
+    "venue": "Proceedings of ICDE. 2000. P. 101–110",
+    "url": "https://doi.org/10.1109/ICDE.2000.839397"
+  },
+  {
+    "key": "virtanen",
+    "number": 18,
+    "authors": "Virtanen P., Gommers R., Oliphant T. E. et al.",
+    "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+    "venue": "Nature Methods. 2020. Vol. 17. P. 261–272",
+    "url": "https://doi.org/10.1038/s41592-019-0686-2"
+  },
+  {
+    "key": "wang",
+    "number": 19,
+    "authors": "Wang T., Yoneki E.",
+    "title": "AutoIndexer: A Reinforcement Learning-Enhanced Index Advisor Towards Scaling Workloads",
+    "venue": "arXiv preprint. 2025. arXiv:2507.23084",
+    "url": "https://arxiv.org/abs/2507.23084"
+  },
+  {
+    "key": "yu",
+    "number": 20,
+    "authors": "Yu T., Zou Z., Sun W., Yan Y.",
+    "title": "Refactoring Index Tuning Process with Benefit Estimation",
+    "venue": "Proceedings of the VLDB Endowment. 2024. Vol. 17, no. 7. P. 1528–1541",
+    "url": "https://doi.org/10.14778/3654621.3654622"
+  }
+]

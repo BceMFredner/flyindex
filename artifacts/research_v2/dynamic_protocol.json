@@ -1,0 +1,13 @@
+{
+  "windows": 6,
+  "queries_per_window": 12,
+  "traces_per_scale": 2,
+  "method_order_seed": 2601129,
+  "query_sampling_seed_formula": "70000 + trace_id*100 + window",
+  "setup_and_warmup": "outside measured windows; same no-index warmup for all methods",
+  "full_neural_encoding": "executed and timed live; no cached features in online traces",
+  "sticky_switch_penalty": 0.02,
+  "learning": "offline trained policy, no online weight updates",
+  "writes": "not executed in this trace experiment; offline reward uses a heuristic write penalty",
+  "inference": "current-window mix is observed before execution; future mixes hidden"
+}

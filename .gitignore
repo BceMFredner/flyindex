@@ -4,6 +4,18 @@
 /.cache/
 /.tmp/
 /data/
+/work/
+
+# Local assistant configuration and account files
+/.agents/
+/.codex/
+/.claude/
+/.aws/
+/.ssh/
+.aider*
+.codex-history*
+
+# Credentials
 .env
 .env.*
 !.env.example
@@ -24,6 +36,9 @@ htmlcov/
 
 # Recomputable caches and local logs (final models and reports are published)
 /artifacts/cache/
+/artifacts/research_v2/cache/
+*.partial.csv
+/artifacts/recommendation.json
 *.log
 *.tmp
 *.part
@@ -34,5 +49,9 @@ htmlcov/
 .DS_Store
 Thumbs.db
 Desktop.ini
+~$*
+*.bak
+*.swp
+*.swo
 
 # flyindex.zip and its checksum are intentionally included for downloading.

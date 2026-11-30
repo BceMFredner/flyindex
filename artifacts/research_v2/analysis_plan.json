@@ -1,0 +1,40 @@
+{
+  "primary_k": 8,
+  "secondary_k": [
+    4,
+    16
+  ],
+  "primary_metric": "optimizer reward; live dynamic wall time reported independently",
+  "primary_comparisons": [
+    [
+      "flywire_hybrid8",
+      "flywire"
+    ],
+    [
+      "flywire_hybrid8",
+      "dqn_mlp_hybrid8"
+    ]
+  ],
+  "anatomy_controls": [
+    "shuffled",
+    "disconnected"
+  ],
+  "hybrid_mechanism_control": "random_hybrid8",
+  "additional_ready_baseline": "Hyrise Drop heuristic, pinned 61f08074d1505ee14bfccee772ff1a539d7910b4, unmodified selection method and explicit cost/catalog/budget adapter",
+  "statistics": "paired bootstrap of learning seeds and SQL parameter banks, scales fixed strata; 2000 draws; physical time descriptive",
+  "dynamic_methods": [
+    "no_secondary",
+    "greedy",
+    "dqn_mlp_hybrid8",
+    "flywire",
+    "flywire_hybrid8",
+    "flywire_hybrid8_sticky"
+  ],
+  "sticky_switch_penalty": 0.02,
+  "trace_ids": [
+    0,
+    1
+  ],
+  "test_metrics_inspected_at_freeze": false,
+  "not_external_preregistration": true
+}
