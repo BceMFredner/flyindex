@@ -5,6 +5,8 @@
 /.tmp/
 /data/
 /work/
+# Root-level editorial drafts are local, like the work/ folder.
+/Статья_*.docx
 
 # Local assistant configuration and account files
 /.agents/
@@ -46,6 +48,7 @@ htmlcov/
 # Editor and OS files
 .idea/
 .vscode/
+.playwright-mcp/
 .DS_Store
 Thumbs.db
 Desktop.ini
