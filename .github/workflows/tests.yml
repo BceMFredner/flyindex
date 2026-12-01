@@ -26,4 +26,6 @@ jobs:
       - name: Check dependencies
         run: python -m pip check
       - name: Run tests
-        run: python -m pytest -q --basetemp=.tmp/pytest
+        run: |
+          New-Item -ItemType Directory -Force -Path .tmp | Out-Null
+          python -m pytest -q --basetemp=.tmp/pytest
